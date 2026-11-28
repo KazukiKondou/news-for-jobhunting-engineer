@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-29",
+  "label": "2026年11月29日 (日)",
+  "intro": "MicrosoftがIgniteでWindows Server <strong>2028</strong>をパブリックプレビュー公開（Microsoft FoundryによるオンプレミスAI推論基盤に拡張）。さくらのクラウドが東京リージョン第<strong>3</strong>ゾーン新設を発表。日欧探査機ベピコロンボが<strong>2026年11月22日</strong>に水星周回軌道投入に成功し、<strong>12</strong>月に「みお」分離予定。",
+  "sections": [
+    {
+      "key": "it",
+      "title": "IT就活ニュース",
+      "intro": null,
+      "articles": [
+        {
+          "position": 1,
+          "title": "Windows Server 2028がパブリックプレビュー公開——Microsoft FoundryでオンプレミスAI推論基盤へと拡張",
+          "summary": "MicrosoftはMicrosoft Ignite 2026（<strong>11月17〜20日</strong>）で、次期サーバーOS「Windows Server 2028」のパブリックプレビュー公開を発表した。セキュリティ設定を起動時からデフォルト有効にする「Hardened Server Core」が目玉で、CIS・DISA STIGベンチマークに準拠した設定が最初から適用される。ストレージ面ではNative NVMeとReFSからの起動もサポート。Microsoft Foundryとの統合によりオンプレミス環境でのAI推論実行基盤としての活用も見据えた設計で、GAの日程は未発表。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/windows_server_2028microsoft_foundryai.html",
+          "tags": ["クラウド", "Microsoft", "技術トレンド"]
+        },
+        {
+          "position": 2,
+          "title": "AWSがDynamoDB互換OSSデータベース「ExtendDB 1.0」公開——PostgreSQL・SQLite・MongoDBをプラグインで切り替え可能",
+          "summary": "<strong>2026年11月18日</strong>、AWSはDynamoDB互換のオープンソースデータベース「ExtendDB 1.0」を公開した（Apache 2.0ライセンス）。ストレージバックエンドをプラグイン方式で切り替えられる構造で、PostgreSQL・SQLiteはStable、MongoDBはBeta、CassandraはExperimentalとして対応する。SQLite搭載の開発用イメージを使えばローカル環境のみで開発・検証が完結し、本番環境への移行時もAWS SDK・CLIのエンドポイントURLを変えるだけで接続できる。DynamoDBを使ったシステムのローカル開発を容易にする実用的なOSSとして注目される。",
+          "sourceName": "Amazon Web Services ブログ",
+          "sourceUrl": "https://aws.amazon.com/jp/blogs/news/introducing-extenddb-an-open-source-dynamodb-compatible-adapter-with-pluggable-storage-backends/",
+          "tags": ["データベース", "AWS", "OSS", "技術トレンド"]
+        },
+        {
+          "position": 3,
+          "title": "Google Antigravity、クラウド上でAIエージェントが稼働し続ける「リモートエージェント」機能を追加",
+          "summary": "GoogleのAI開発環境「Antigravity」に、Googleが管理するクラウド環境でAIエージェントを継続稼働させる「リモートエージェント」機能が追加された。これまでAIエージェントはローカル端末での稼働が前提だったが、リモートエージェント機能によりクラウド側でタスクを実行し続けられるようになる。就業時間外でもAIエージェントが動き続けるため、夜間・休日にまたがる長時間タスクも自動で処理できる。GeminiとMCPを組み合わせてアプリ開発全体をオーケストレートするような用途での活用が期待されている。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/google_antigravityaiai.html",
+          "tags": ["AI", "Google", "エージェント", "技術トレンド"]
+        },
+        {
+          "position": 4,
+          "title": "さくらのクラウド、東京リージョン第3ゾーン新設と新ネットワーク基盤・新DBサービスを発表",
+          "summary": "さくらインターネットが2026年<strong>11月25〜26日</strong>に開催した「SAKURA DEKIRU Conference 2026」で、さくらのクラウドに東京リージョン第<strong>3</strong>ゾーンを新設することを発表した。あわせて新ネットワーク基盤と新データベースサービスの投入も明らかにされた。国産パブリッククラウドとして政府・自治体への採用が進む中、東京リージョンのキャパシティ拡張と機能強化は、大規模エンタープライズ案件への対応力向上を示している。国内エンジニアとしてさくらのクラウドを触れる機会が増えることが見込まれる。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/post_310.html",
+          "tags": ["クラウド", "インフラ", "技術トレンド"]
+        },
+        {
+          "position": 5,
+          "title": "ITエンジニア転職者の約7割が「入社後に求人情報との食い違いを経験」——開発体制・担当業務が主なギャップ",
+          "summary": "マイナビTECH+が<strong>2026年11月10日</strong>に掲載した転職実態調査によると、転職を経験したITエンジニアの約<strong>7</strong>割が「入社後に求人票等の情報と実態の食い違いを経験した」と回答した。食い違いが多い情報としては、求人票からは把握しにくい開発体制や担当業務の実態が挙げられた。就活・転職活動においては求人票の内容だけでなく、採用面接での質問や技術ブログ・OB訪問などを通じて実態を事前に確認する重要性が示されている。",
+          "sourceName": "マイナビTECH+",
+          "sourceUrl": "https://news.mynavi.jp/techplus/article/20261110-5293323/",
+          "tags": ["採用", "転職", "エンジニア転職"]
+        }
+      ]
+    },
+    {
+      "key": "thinking",
+      "title": "思考力を育てる",
+      "intro": "AI時代こそ、自分の思考力を鍛えるニュース。技術ニュースだけ追っていても本質的な力はつきません。",
+      "articles": [
+        {
+          "position": 6,
+          "title": "AI変革に「予測」は不要——リーダーに問われるのは仕事の再設計とスキル投資の意思決定",
+          "summary": "Forbes JAPANが2026年11月に掲載した論考は、AIの行方を予測することに多くの時間が費やされている状況に問題を提起する。「AIが次にどこへ向かうのかという予測には、まるでその未来があらかじめ決まっているかのように、多くの時間が費やされている」と指摘し、実際の組織変革はAIの将来予測ではなく、今ここでリーダーが下す「仕事の再設計」と「スキルへの投資」についての意思決定から生まれると論じる。技術の変化スピードを前に受け身になりがちな現状に対し、エンジニアにとっても自分のキャリアを「設計する」という能動的な姿勢の重要性を示唆する内容だ。",
+          "sourceName": "Forbes JAPAN",
+          "sourceUrl": "https://forbesjapan.com/articles/detail/108514",
+          "tags": ["思考力", "AI", "組織変革", "リーダーシップ"]
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "視野を広げる",
+      "intro": "視野を広げるためのニュース。IT就活生は技術に偏りがちなので、ここではあえてIT以外の話題も入れています。",
+      "articles": [
+        {
+          "position": 7,
+          "title": "日欧探査機ベピコロンボ、水星周回軌道投入に成功——史上2例目、2027年4月から2機同時観測へ",
+          "summary": "日本（JAXA）とEU（ESA）の共同宇宙探査ミッション「ベピコロンボ」が<strong>2026年11月22日</strong>（日本時間）、水星の周回軌道への投入に成功した。史上<strong>2</strong>例目の水星周回軌道投入であり、NASAのメッセンジャー探査機（<strong>2011</strong>年）に次ぐ快挙となる。噴射は計画値の<strong>77</strong>%で早期終了したため周回軌道は計画(<strong>58</strong>時間)を上回る<strong>75</strong>時間周期となったが、科学観測への影響はないとされる。<strong>12月9〜10日</strong>には日本の探査機「みお」が分離し、<strong>2027年4月</strong>から日欧<strong>2</strong>機による同時観測が始まる予定。",
+          "sourceName": "sorae（宇宙へのポータルサイト）",
+          "sourceUrl": "https://sorae.info/space/20261124-bepicolombo-arrived.html",
+          "tags": ["宇宙", "科学", "JAXA"]
+        }
+      ]
+    }
+  ]
+}
