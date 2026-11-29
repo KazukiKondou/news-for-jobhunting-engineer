@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-30",
+  "label": "2026年11月30日 (月)",
+  "intro": "jQuery <strong>4.1</strong>が内部実装をquerySelectorAllに統一して正式リリース、3.x系最後のjQuery <strong>3.8</strong>も同時公開。レバテックの調査では<strong>28</strong>卒ITエンジニア採用の<strong>9</strong>割超が維持・拡大方針と判明。男子バスケ日本代表がカタールを下し<strong>2027</strong>年ワールドカップ<strong>3</strong>大会連続出場を確定させた。",
+  "sections": [
+    {
+      "key": "it",
+      "title": "IT就活ニュース",
+      "intro": null,
+      "articles": [
+        {
+          "position": 1,
+          "title": "AI時代でも28卒ITエンジニア採用は縮小せず——9割超の企業が「維持・拡大」方針",
+          "summary": "レバテックは<strong>2026年11月11日</strong>、ITエンジニア採用を実施している企業担当者<strong>553</strong>名を対象とした「AI時代における新卒ITエンジニアの採用動向調査」の結果を発表した。<strong>28</strong>卒のITエンジニア採用数は<strong>9</strong>割超の企業が「維持・拡大」方針で、生成AI普及後も新卒採用需要は衰えていない実態が示された。一方、<strong>2026</strong>卒では採用目標を「下回った」「下回る予定」と回答した担当者が<strong>24.0</strong>%にのぼり、約<strong>4</strong>社に<strong>1</strong>社が目標未達という採用難の実情も明らかになった。調査は<strong>2026年7月14日〜22日</strong>にかけてインターネットで実施された。",
+          "sourceName": "PR TIMES（レバテック）",
+          "sourceUrl": "https://prtimes.jp/main/html/rd/p/000001005.000010591.html",
+          "tags": ["採用", "28卒", "新卒採用"]
+        },
+        {
+          "position": 2,
+          "title": "jQuery 4.1正式リリース——内部実装をquerySelectorAllに統一し高速化、3.x系最後の3.8も同時公開",
+          "summary": "jQuery <strong>4.1</strong>の正式版がリリースされた。今バージョン最大の変更は内部実装の全面的なquerySelectorAllへの統一で、より高速なセレクター処理が実現されている。両バージョンにはセレクタエンジンのReDoS（正規表現によるサービス拒否）脆弱性への修正も含まれる。同時に、jQuery <strong>3.x</strong>系の最後のマイナーリリースとなる「jQuery <strong>3.8</strong>」も公開され、今後<strong>3.x</strong>系は重大な修正のみを受け取るメンテナンスフェーズへと移行する。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/jquery_41queryselectoralljquery_3xjquery_38.html",
+          "tags": ["JavaScript", "OSS", "技術トレンド"]
+        },
+        {
+          "position": 3,
+          "title": ".NET 11正式リリース——C# 15に共用型を導入、JIT・AOTコンパイラも高速化",
+          "summary": "Microsoftが「.NET <strong>11</strong>」の正式版をリリースした。開発言語C# <strong>15</strong>では、異なる型のいずれかを格納できる「共用型（Union Types）」が導入され、より厳密な型安全性が実現される。JIT（実行時コンパイル）とAOT（事前コンパイル）の両コンパイラが高速化されたほか、コマンドラインツールも強化されている。エンタープライズ環境でも広く使われる.NETの新バージョンとして、パフォーマンス改善と言語機能の拡充が主な変更点となっている。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/net_11cjitaot.html",
+          "tags": [".NET", "Microsoft", "技術トレンド"]
+        },
+        {
+          "position": 4,
+          "title": "PostgreSQL 19正式リリース——ノンブロッキングなREPACKとI/Oワーカーのオートスケールを追加",
+          "summary": "<strong>2026年11月24日</strong>、オープンソースのリレーショナルデータベース「PostgreSQL <strong>19</strong>」の正式版がリリースされた。今バージョンの主な新機能はノンブロッキングなテーブル再編成「REPACK」とI/Oワーカー数のオートスケール対応で、Autovacuumの並列化も導入されて大規模テーブルでのメンテナンス処理が効率化される。ベータ版で多数のバグが発見されたため、当初予定（<strong>9</strong>月下旬）から延期してのリリースとなった。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/postgresql_19repackio.html",
+          "tags": ["データベース", "OSS", "技術トレンド"]
+        },
+        {
+          "position": 5,
+          "title": "Google Workspace MCPサーバ・CLIが正式版に——AIエージェントとWorkspaceを連携可能に",
+          "summary": "Googleは<strong>2026年11月26日</strong>、「Google Workspace MCPサーバ」と「Google Workspace CLI」の正式版リリースを発表した。MCPサーバを通じてAIエージェントがGoogleのWorkspaceサービスを操作できるようになる。エンジニアがMCPプロトコルを使って業務自動化を実装する際に、Google製の生産性ツール群をエージェントの実行ステップとして組み込める環境が整った。AIエージェント開発の実用的なインテグレーションポイントが公式サポートされたことで、業務自動化の実装範囲が広がる。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/google_workspace_mcpgoogle_workspace_cli.html",
+          "tags": ["AI", "Google", "MCP", "技術トレンド"]
+        }
+      ]
+    },
+    {
+      "key": "thinking",
+      "title": "思考力を育てる",
+      "intro": "AI時代こそ、自分の思考力を鍛えるニュース。技術ニュースだけ追っていても本質的な力はつきません。",
+      "articles": [
+        {
+          "position": 6,
+          "title": "構想力と実行力を兼ね備えるリーダーが少ない理由——DHBRが解説する心理的盲点と自己認識",
+          "summary": "DIAMONDハーバード・ビジネス・レビューは<strong>2026年11月14日〜20日</strong>公開の必読記事<strong>13</strong>本を選出した週次キュレーションのメインテーマとして、「リーダーに求められる「構想力」と「実行力」の両輪」を打ち出した。その中核論考では、構想力と実行力を両立できるリーダーが少ない背景に、リーダー自身が自分の行動・判断パターンに気づけない「心理的な盲点」があると指摘している。自己認識を改め、真の協働を実現するための<strong>4</strong>つの戦略が示されており、認知バイアスへの対処を組織マネジメントの実践に落とし込んだ内容となっている。",
+          "sourceName": "DIAMOND ハーバード・ビジネス・レビュー",
+          "sourceUrl": "https://dhbr.diamond.jp/articles/-/15215",
+          "tags": ["思考力", "リーダーシップ", "認知バイアス", "自己認識"]
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "視野を広げる",
+      "intro": "視野を広げるためのニュース。IT就活生は技術に偏りがちなので、ここではあえてIT以外の話題も入れています。",
+      "articles": [
+        {
+          "position": 7,
+          "title": "バスケ男子日本代表、カタールを下して2027年ワールドカップ出場権を獲得——3大会連続出場が確定",
+          "summary": "男子バスケットボール日本代表は<strong>2026年11月29日</strong>のFIBAバスケットボールワールドカップ<strong>2027</strong>年アジア2次予選でカタール代表を下し、ワールドカップ出場権を確定させた。カタールのアブドラ・ムサ選手が<strong>46</strong>得点と奮闘したものの、日本はこれを退けて白星を挙げた。<strong>3</strong>大会連続のワールドカップ出場が決まり、アジア屈指の強豪としての存在感を改めて示した。",
+          "sourceName": "FIBA公式",
+          "sourceUrl": "https://www.fiba.basketball/en/news/mousas-46-put-to-naught-as-japan-oust-qatar-to-qualify",
+          "tags": ["スポーツ", "バスケットボール", "日本代表"]
+        }
+      ]
+    }
+  ]
+}
