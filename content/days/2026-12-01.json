@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-01",
+  "label": "2026年12月1日 (火)",
+  "intro": "サイバーエージェントが新卒採用AIエンジニア枠を「ビジネスリードエンジニア」等<strong>2</strong>職種に再編。さくらインターネットが月額固定AI API「シンプルAI」を<strong>12</strong>月<strong>10</strong>日から正式提供予定と発表。書道のユネスコ無形文化遺産登録を審議する政府間委員会が<strong>12</strong>月<strong>1</strong>〜<strong>3</strong>日に最終決定予定。",
+  "sections": [
+    {
+      "key": "it",
+      "title": "IT就活ニュース",
+      "intro": null,
+      "articles": [
+        {
+          "position": 1,
+          "title": "サイバーエージェント、AI・データ新卒採用枠を2職種に再編——「ビジネスリードエンジニア」と「テックリードエンジニア」を新設",
+          "summary": "サイバーエージェントは<strong>2028</strong>年度新卒採用から、AI・データ領域のエンジニア枠を「ビジネスリードエンジニア（AI・データ）」と「テックリードエンジニア（AI・データ）」の<strong>2</strong>職種に再編した。<strong>2019</strong>年の策定以来初となるエンジニア評価制度「JBキャリアプログラム」の全面刷新に伴うもので、AI時代に求めるエンジニア像を定義しなおした。ビジネスリードエンジニアは事業やプロダクトの現場で何を作るかを自ら決め実行する役割。テックリードエンジニアは技術の専門性で成果を出す役割で、両枠の併願はできない。",
+          "sourceName": "@IT",
+          "sourceUrl": "https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news016.html",
+          "tags": ["採用", "28卒", "新卒採用", "AI"]
+        },
+        {
+          "position": 2,
+          "title": "さくらインターネット、月額固定のAI API「シンプルAI」発表——12月10日から正式提供、OpenAI API互換形式",
+          "summary": "さくらインターネットは<strong>2026年11月25〜26日</strong>のイベントで、AIを月額固定料金で提供する「シンプルAI」を発表した。システムへの組み込みを主な用途として想定しており、OpenAI APIと同じ形式で呼び出せる。同社はモデルが変わると応答が変わる問題に着目し、モデルの長期安定提供を目指す方針を示した。正式提供は<strong>2026年12月10日</strong>を予定しており、既存の従量課金サービス「さくらのAI Engine」とは別の位置づけとなる。",
+          "sourceName": "ITmedia NEWS",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
+          "tags": ["AI", "クラウド", "APIサービス", "技術トレンド"]
+        },
+        {
+          "position": 3,
+          "title": "MCP仕様の更新が半年サイクルへ——3月と9月の年2回定期リリース、次回は2027年3月30日",
+          "summary": "AIエージェント開発の標準規格「MCP（Model Context Protocol）」を管理するAgentic AI Foundation（AAIF）は、今後の仕様更新を<strong>3</strong>月と<strong>9</strong>月の半年ごとに定期的に行うと発表した。これまで不定期だった更新が年<strong>2</strong>回の定期リリースサイクルに移行することで、開発者は仕様変更のスケジュールを見通しやすくなる。次回の更新バージョン「<strong>2027-03-30</strong>」は<strong>2027年3月30日</strong>を目標としており、現行の最新仕様は<strong>2026年7月28日</strong>付の「<strong>2026-07-28</strong>」版。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/mcp39.html",
+          "tags": ["MCP", "AIエージェント", "技術トレンド"]
+        },
+        {
+          "position": 4,
+          "title": "VS Code 1.147でMCPサーバーからエージェントスキルを配布できる「Skills over MCP」が利用可能に",
+          "summary": "MicrosoftはVS Code <strong>1.147</strong>以降でMCPサーバーからエージェントスキルを直接読み込める「Skills over MCP」機能を利用可能にしたと<strong>2026年11月18日</strong>付のブログで発表した。MCPサーバーのツールと同じ認証・アクセス制御でスキルを配布できるため、AIエージェント向けスキルの共有と再利用の仕組みが整う。公式拡張の識別子は「io.modelcontextprotocol/skills」で、SKILL.mdをルートに置くディレクトリ形式でスキルを定義する。",
+          "sourceName": "Microsoft Tech Community",
+          "sourceUrl": "https://techcommunity.microsoft.com/blog/azuredevcommunityblog/skills-over-mcp-are-now-available-in-vs-code/4574580",
+          "tags": ["MCP", "VS Code", "AIエージェント", "技術トレンド"]
+        }
+      ]
+    },
+    {
+      "key": "thinking",
+      "title": "思考力を育てる",
+      "intro": "AI時代こそ、自分の思考力を鍛えるニュース。技術ニュースだけ追っていても本質的な力はつきません。",
+      "articles": [
+        {
+          "position": 5,
+          "title": "AIビッグデータ時代こそ直観力が重要——DHBR12月号が「経験のデータベース」としての直観を特集",
+          "summary": "DIAMONDハーバード・ビジネス・レビュー<strong>2026</strong>年<strong>12</strong>月号（<strong>11</strong>月<strong>10</strong>日発売）は「リーダーの直観力」を特集した。一橋大学大学院の鈴木真介教授は、AIやビッグデータが普及した時代にこそ直観の重要性が増すと論じている。直観とは「経験」というデータベースから引き出される能力であり、膨大なデータを処理できる時代だからこそ蓄積された経験知を活用する力が差別化要因になるという内容。ファーストリテイリング・柳井正氏のインタビューや重圧下での意思決定を扱う論文も掲載されている。",
+          "sourceName": "DIAMOND ハーバード・ビジネス・レビュー",
+          "sourceUrl": "https://www.diamond.co.jp/magazine/059691226.html",
+          "tags": ["思考力", "直観", "意思決定", "AI時代"]
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "視野を広げる",
+      "intro": "視野を広げるためのニュース。IT就活生は技術に偏りがちなので、ここではあえてIT以外の話題も入れています。",
+      "articles": [
+        {
+          "position": 6,
+          "title": "書道のユネスコ無形文化遺産登録、政府間委員会で12月1〜3日に最終決定へ——評価機関は「記載」勧告",
+          "summary": "ユネスコの評価機関は日本の「書道」について無形文化遺産への「記載（登録）」を勧告しており、文化庁が<strong>2026年11月5日</strong>に発表した。<strong>11月30日</strong>〜<strong>12月5日</strong>に中国・厦門で開催される第<strong>21</strong>回ユネスコ政府間委員会において、<strong>12月1〜3日</strong>の間に最終決定が行われる予定。登録が実現すれば日本の無形文化遺産は「和食」「和紙」などに続き<strong>24</strong>件目となる。今回の登録勧告は審査の順番待ちによる約<strong>2</strong>年の遅延を経て実現したもの。",
+          "sourceName": "文化庁",
+          "sourceUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94461801.html",
+          "tags": ["文化", "ユネスコ", "無形文化遺産", "書道"]
+        }
+      ]
+    }
+  ]
+}
