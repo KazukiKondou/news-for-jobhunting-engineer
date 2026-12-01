@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-02",
+  "label": "2026年12月2日 (水)",
+  "intro": "SES事業者「エンジニアのミカタ」が負債<strong>13.7</strong>億円で事業停止・自己破産へ、経歴詐称告発から<strong>66</strong>日。DHBR<strong>11</strong>月号は権限委譲「任せる技術」を特集し、委譲を阻む内的要因を解き明かす。ヤンバルクイナで凍結精子を使った人工授精が初成功し、有精卵がふ化直前まで発生。",
+  "sections": [
+    {
+      "key": "it",
+      "title": "IT就活ニュース",
+      "intro": null,
+      "articles": [
+        {
+          "position": 1,
+          "title": "SES「エンジニアのミカタ」、経歴詐称告発から66日で自己破産へ——負債13.7億円・労働債権者500名",
+          "summary": "派遣エンジニアの経歴詐称疑惑をXで告発されていたSES事業者「エンジニアのミカタ」（新宿区）が、<strong>2026年11月30日</strong>付で事業を停止し自己破産申し立てを準備している。負債額は約<strong>13.7</strong>億円で、債権者は従業員含む約<strong>700</strong>名。うち約<strong>500</strong>名が労働債権を持つとされる。告発はXで始まり、代表は一部誇張記載を認めたが信用回復に至らず追加出資も得られなかった。告発から<strong>66</strong>日での破綻で、関連<strong>10</strong>社超の連鎖破綻が懸念されており、スキルシート（経歴書）の信頼性をめぐる問題がSES業界に波紋を広げている。",
+          "sourceName": "ITmedia NEWS",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/01/2000003584/",
+          "tags": ["採用", "SES", "倒産", "経歴詐称"]
+        },
+        {
+          "position": 2,
+          "title": "AnthropicのアモデイCEO、次期AIモデルの事前学習を少なくとも6週間延期——暗号解読のうわさ広がる中",
+          "summary": "AnthropicのCEOダリオ・アモデイ氏は、次期AIモデルの事前学習(pretraining)開始を少なくとも<strong>6</strong>週間延期すると発表した。同社のモデルが暗号解読をできるとのうわさが社外に広まる中での決定で、ITmedia NEWSが<strong>2026年12月1日</strong>付で報じた。事前学習はAIモデルが大規模データから基礎能力を獲得する初期工程にあたり、今回の延期は次期Claudeモデルの公開スケジュールに影響する。同社は「Claude」シリーズを開発するAI研究企業。",
+          "sourceName": "ITmedia NEWS",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
+          "tags": ["AI", "Anthropic", "技術トレンド", "LLM"]
+        },
+        {
+          "position": 3,
+          "title": "AWS re:Invent 2026開幕——オープンウエイトモデル「Ergo」・推論特化チップ「Trainium3SR」などを発表、MUFGとの協業拡大も",
+          "summary": "Amazonは米ラスベガスで<strong>11月30日</strong>から始まったAWS re:Invent 2026で、オープンウエイトのAIモデル「Amazon Ergo」と推論向けチップ「Trainium3SR」などを発表した。クラウド Watchが<strong>11月30日</strong>付で報じた。Ergoは実行環境を自由に選択できるオープンウエイトモデルとして位置づけられ、Trainium3SRは推論処理への特化が特徴。またMUFG（三菱UFJフィナンシャル・グループ）との協業拡大も明らかにされた。",
+          "sourceName": "クラウド Watch",
+          "sourceUrl": "https://cloud.watch.impress.co.jp/docs/event/2160937.html",
+          "tags": ["AWS", "クラウド", "AIモデル", "技術トレンド"]
+        },
+        {
+          "position": 4,
+          "title": "GitHub Copilotのコードレビューが累計6000万件超——リリース以来10倍の利用増、GitHub上のコードレビューの5分の1超を占める",
+          "summary": "GitHubは、Copilotが実施したコードレビューの累計件数が<strong>6000</strong>万件を超えたと発表した。リリース以来の利用量は<strong>10</strong>倍以上に増加し、GitHubプラットフォーム上で行われるコードレビュー全体の<strong>5</strong>分の<strong>1</strong>以上を占めるまでになった。コードレビューは論理的なコード範囲に紐付けたフィードバック提供や、同種の指摘を一括修正できる機能が特徴。正確性・シグナルの質・速度が継続的に改善されており、深い問題を検出するためにわずかにレイテンシを増やす調整も行われた。",
+          "sourceName": "GitHub Blog",
+          "sourceUrl": "https://github.blog/news-insights/product-news/60-million-copilot-code-reviews-and-counting/",
+          "tags": ["GitHub", "Copilot", "AIコードレビュー", "技術トレンド"]
+        }
+      ]
+    },
+    {
+      "key": "thinking",
+      "title": "思考力を育てる",
+      "intro": "AI時代こそ、自分の思考力を鍛えるニュース。技術ニュースだけ追っていても本質的な力はつきません。",
+      "articles": [
+        {
+          "position": 5,
+          "title": "DHBR 11月号特集「任せる技術」——権限委譲を阻む内的要因を解き明かし、自律的に考える人材育成を探る",
+          "summary": "DIAMOND ハーバード・ビジネス・レビュー<strong>2026年11月号</strong>（<strong>10月9日</strong>発売）の特集「任せる技術——みずから考え、行動する人を育てる」では、権限委譲を妨げるリーダー自身の内的要因を解き明かし、意思決定権限の設計で陥りがちな罠を特定する。適切な情報を持つ人に決定権を委ねることで組織のスピードと質が高まるという考え方が軸になっている。MITスローン校のエルズベス・ジョンソン氏による「権限委譲の難しさの乗り越え方」、キヤノン・御手洗冨士夫氏のインタビュー「トップを任せる人間は性格で見極める」なども収録されている。",
+          "sourceName": "DIAMOND ハーバード・ビジネス・レビュー",
+          "sourceUrl": "https://www.diamond.co.jp/magazine/059691126.html",
+          "tags": ["思考力", "権限委譲", "組織", "リーダーシップ"]
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "視野を広げる",
+      "intro": "視野を広げるためのニュース。IT就活生は技術に偏りがちなので、ここではあえてIT以外の話題も入れています。",
+      "articles": [
+        {
+          "position": 6,
+          "title": "ヤンバルクイナで凍結精子を使った人工授精が初成功——有精卵がふ化直前まで発生、他の鳥類への応用期待",
+          "summary": "大阪公立大学、どうぶつたちの病院沖縄、国立環境研究所、沖縄美ら島財団の共同研究グループは<strong>2026年10月15日</strong>、絶滅危惧種ヤンバルクイナで凍結精子を使った人工授精に世界で初めて成功したと発表した。誕生した有精卵はふ化直前まで胚が発生したが、ひながくちばしで卵殻を破れずふ化は実現しなかった。新技術では従来必要だった凍結保護物質の除去工程が不要で、卵との親和性が高い新物質を使って直接人工授精できる。成果は国際学術誌「Scientific Reports」に掲載されており、研究グループはこの技術が他の鳥類の人工繁殖にも応用できると見込む。",
+          "sourceName": "琉球新報",
+          "sourceUrl": "https://ryukyushimpo.jp/news/entry-5557934.html",
+          "tags": ["科学", "保全", "絶滅危惧種", "バイオテクノロジー"]
+        }
+      ]
+    }
+  ]
+}

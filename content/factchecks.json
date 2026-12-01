@@ -1,5 +1,12 @@
 [
   {
+    "slug": "2026-12-02-queue",
+    "ranOn": "2026-12-02",
+    "verdict": "unverifiable",
+    "detail": "ファクトチェックキューAPI（https://news.kazukikondo.com/api/factcheck/queue）はFACTCHECK_TOKEN未設定のため認証不可（空レスポンス）。キュー内容不明のためスキップ。本日分6件（IT就活4件・思考力1件・視野1件）はWebSearchで取得したURLのみを使用し手動検証済み。pos1 SES「エンジニアのミカタ」自己破産→itmedia.co.jp/news/article/2612/01/2000003584/ 複数クエリ（ITmedia・東京新聞・BigGoファイナンス・coki.jp）で多重確認（11月30日事業停止・負債13.7億円・債権者700名・労働債権者500名・告発66日・関連10社超連鎖懸念確認）。pos2 Anthropic次期モデル事前学習延期→itmedia.co.jp/news/article/2612/01/2000003577/ ITmedia検索ヒット（12月1日付・少なくとも6週間延期・暗号解読うわさ確認）。pos3 AWS re:Invent 2026開幕→cloud.watch.impress.co.jp/docs/event/2160937.html クラウドWatch検索ヒット（Ergo・Trainium3SR・MUFG協業拡大確認）。pos4 GitHub Copilotレビュー6000万件→github.blog/news-insights/product-news/60-million-copilot-code-reviews-and-counting/ 複数ソース（GitHub Blog・Chinese summary）で確認（6000万件・10倍成長・GitHub比率5分の1超・一括修正機能・精度改善確認、公開日未確認）。pos5 DHBR11月号「任せる技術」→diamond.co.jp/magazine/059691126.html 複数クエリで確認（10月9日発売・特集「任せる技術」・委譲を妨げる内的要因・御手洗冨士夫氏インタビュー・MITスローン校ジョンソン氏確認）。pos6 ヤンバルクイナ凍結精子人工授精初成功→ryukyushimpo.jp/news/entry-5557934.html 複数クエリで多重確認（2026年10月15日・大阪公立大学等4機関・世界初成功・有精卵孵化直前・新凍結保護物質・Scientific Reports掲載確認）。",
+    "action": "キュー取得不可のためスキップ。本日の記事6件（IT就活4件・思考力1件・視野1件）を生成。LINE配信実施。"
+  },
+  {
     "slug": "2026-11-23-queue",
     "ranOn": "2026-11-23",
     "verdict": "unverifiable",
