@@ -1,5 +1,12 @@
 [
   {
+    "slug": "2026-12-03-queue",
+    "ranOn": "2026-12-03",
+    "verdict": "unverifiable",
+    "detail": "ファクトチェックキューAPI（https://news.kazukikondo.com/api/factcheck/queue）はFACTCHECK_TOKEN未設定のため認証不可（空レスポンス）。キュー内容不明のためスキップ。本日分6件（IT就活4件・思考力1件・視野1件）はWebSearchで取得したURLのみを使用し手動検証済み。pos1 AWS Project C2→publickey1.jp/blog/26/awsproject_c2ailean.html Publickey 2026年12月2〜3日記事として検索ヒット（タイトル「AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証」確認）。pos2 Azure DevOps ELM GA→github.blog/changelog/2026-11-19-enterprise-live-migrations-from-azure-devops-generally-available 検索結果に完全URLとして出現（2026-11-19 GA、継続同期、ワークアイテム対象外、Azure DevOps CLI確認）。pos3 ITエンジニア本大賞2027→codezine.jp/news/detail/30119 検索結果に完全URLとして出現（締切12月6日・6冊投票・1月下旬ベスト10・2月17日Developers Summit 2027確認）。pos4 PostgreSQL 19→forest.watch.impress.co.jp/docs/news/2158045.html 検索結果に出現（2026年11月19日リリース、REPACK/CONCURRENTLY、pg_plan_advice、read-your-writes、AI/LLM bug reportsによる数週間遅延確認）。pos5 DHBR 12月号「リーダーの直観力」→diamond.co.jp/magazine/059691226.html 検索結果に完全URLとして出現（2026年11月発売・鈴木真介教授「AIとビッグデータ時代に直観重要」・柳井正インタビュー・梅原大吾インタビュー確認）。pos6 書道ユネスコ→kumanichi.com/articles/2060731 検索結果に完全URLとして出現（第21回政府間委員会11月30日〜12月5日厦門・評価機関「記載が適当」勧告・日本申請勧告が覆った例なし・24件目・12月2日配信newsletter「ユネスコは12月1日書道を記載」確認）。",
+    "action": "キュー取得不可のためスキップ。本日の記事6件（IT就活4件・思考力1件・視野1件）を生成。LINE配信実施。"
+  },
+  {
     "slug": "2026-12-02-queue",
     "ranOn": "2026-12-02",
     "verdict": "unverifiable",

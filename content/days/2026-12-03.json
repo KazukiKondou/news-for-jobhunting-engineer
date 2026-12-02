@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-03",
+  "label": "2026年12月3日 (木)",
+  "intro": "AWS re:InventでAIによる論理検証ツール「Project C2」が発表され、PostgreSQL <strong>19</strong> はREPACKコマンドで肥大化テーブルを無停止整理できるように。日本の書道が厦門のユネスコ委員会で国内<strong>24</strong>件目の無形文化遺産に登録された。",
+  "sections": [
+    {
+      "key": "it",
+      "title": "IT就活ニュース",
+      "intro": null,
+      "articles": [
+        {
+          "position": 1,
+          "title": "AWS、AIエージェントで仕様とコードからLeanコードを生成し論理的に検証する「Project C2」発表——数学的に厳密なバグ検出を実現",
+          "summary": "Amazon Web ServicesはAWS re:Invent 2026で、AIエージェントに仕様とコードからLean言語のコードを生成させてプログラムの正しさを数学的に検証する「Project C2」を発表した。Publickeyが2026年12月2〜3日付で報じた。Leanは定理証明支援系の言語で、コードの論理的矛盾を見つけることができる。AIが静的解析や従来のテストでは見つけにくいクラスのバグを自動的に検証することが目標とされており、AWSがLean言語をエージェント型AIの数学的保証に積極活用する方針を打ち出した格好だ。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
+          "tags": ["AI", "技術トレンド", "AWS", "形式検証"]
+        },
+        {
+          "position": 2,
+          "title": "Azure DevOpsからGitHub Enterprise Cloudへのライブマイグレーション「ELM」が一般提供開始——移行中も開発継続可、ワークアイテムは対象外",
+          "summary": "GitHubは<strong>2026年11月19日</strong>、Azure DevOps ServicesのリポジトリをGitHub Enterprise Cloud（データ居住地対応版）へライブ移行できる「Enterprise Live Migrations（ELM）」の一般提供を開始した。移行期間中もチームが継続して開発できるよう、Azure DevOpsへの変更をGitHubへ継続的に同期する方式を採用している。なお、ワークアイテム・パイプライン定義・ウィキ・テスト成果物はELMの対象外で、Azure DevOps CLIのコマンドラインから実行する。",
+          "sourceName": "GitHub Blog",
+          "sourceUrl": "https://github.blog/changelog/2026-11-19-enterprise-live-migrations-from-azure-devops-generally-available",
+          "tags": ["GitHub", "DevOps", "技術トレンド", "移行"]
+        },
+        {
+          "position": 3,
+          "title": "「ITエンジニア本大賞2027」の投票スタート——締切は12月6日、2月の「Developers Summit 2027」で大賞決定",
+          "summary": "翔泳社主催の「ITエンジニア本大賞2027」のWeb投票が始まり、締切は<strong>2026年12月6日</strong>（日）となっている。技術書・ビジネス書の2部門から各<strong>6</strong>冊まで選んで投票できる仕組みで、<strong>1月</strong>下旬にベスト<strong>10</strong>が発表される。最終的な大賞は<strong>2027年2月17日</strong>開催の「Developers Summit 2027」内のプレゼン大会で決まる。エンジニアが選ぶ本賞として毎年注目度が高く、翌年の学習計画を立てる参考にもなる。",
+          "sourceName": "CodeZine",
+          "sourceUrl": "https://codezine.jp/news/detail/30119",
+          "tags": ["コミュニティ", "技術書", "エンジニア"]
+        },
+        {
+          "position": 4,
+          "title": "PostgreSQL 19正式リリース——無停止でテーブル肥大化を整理するREPACKコマンド追加、AI/LLMの大量バグ報告で数週間遅延も",
+          "summary": "PostgreSQL Global Development GroupはPostgreSQL <strong>19</strong>を<strong>2026年11月19日</strong>に正式リリースした。目玉機能はテーブルの肥大化を解消するREPACKコマンドで、CONCURRENTLY指定時は読み書きをブロックせずに実行できる。また新拡張pg_plan_adviceによりクエリプランナーに独自ガイダンスを与えられるようになり、スタンバイでの「read-your-writes」一貫性もサポートされた。サポート期間は<strong>2031年11月19日</strong>まで。なお、AI・LLMが生成した大量のバグ報告・セキュリティ問題への対応に追われ、リリースが数週間遅延した経緯もある。",
+          "sourceName": "窓の杜",
+          "sourceUrl": "https://forest.watch.impress.co.jp/docs/news/2158045.html",
+          "tags": ["データベース", "技術トレンド", "オープンソース", "PostgreSQL"]
+        }
+      ]
+    },
+    {
+      "key": "thinking",
+      "title": "思考力を育てる",
+      "intro": "AI時代こそ、自分の思考力を鍛えるニュース。技術ニュースだけ追っていても本質的な力はつきません。",
+      "articles": [
+        {
+          "position": 5,
+          "title": "DHBR 12月号特集「リーダーの直観力」——AIとビッグデータの時代に直観の重要性が高まると一橋大教授が論じる、柳井正・梅原大吾も登場",
+          "summary": "DIAMOND ハーバード・ビジネス・レビュー<strong>2026年12月号</strong>（<strong>11月</strong>発売）の特集「リーダーの直観力」では、AIとビッグデータが台頭する時代だからこそ直観の重要性が高まると論じる。一橋大学の鈴木真介教授は直観を「経験」のデータベースから生まれる能力と捉え、論理だけでは到達できない判断領域を解説する。ファーストリテイリング会長兼社長・柳井正氏は直観を「決断のための道具」と位置づけ覚悟ある実行を説き、プロゲーマーの梅原大吾氏は「直観が働く状況を見極める」考え方を語っている。",
+          "sourceName": "DIAMOND ハーバード・ビジネス・レビュー",
+          "sourceUrl": "https://www.diamond.co.jp/magazine/059691226.html",
+          "tags": ["思考力", "直観", "意思決定", "リーダーシップ"]
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "視野を広げる",
+      "intro": "視野を広げるためのニュース。IT就活生は技術に偏りがちなので、ここではあえてIT以外の話題も入れています。",
+      "articles": [
+        {
+          "position": 6,
+          "title": "日本の「書道」、ユネスコ無形文化遺産代表一覧に登録——厦門会合で正式決定、国内24件目",
+          "summary": "ユネスコの第<strong>21</strong>回無形文化遺産保護条約政府間委員会（中国・厦門、<strong>11月30日</strong>〜<strong>12月5日</strong>）で、日本が申請していた「書道」が無形文化遺産代表一覧表への登録を決定した。<strong>12月1日</strong>前後に審査・決定され、<strong>2024</strong>年の「伝統的酒造り」以来、国内<strong>24</strong>件目の登録となった。書道は筆や墨を使った日常的な手書きの文字表現で、手紙や正月の書き初めなどで用いられる。事前の評価機関勧告は「記載（登録）が適当」であり、共同通信によると日本申請の勧告が覆った例はないとされている。",
+          "sourceName": "熊本日日新聞",
+          "sourceUrl": "https://kumanichi.com/articles/2060731",
+          "tags": ["文化", "UNESCO", "伝統文化", "日本"]
+        }
+      ]
+    }
+  ]
+}
