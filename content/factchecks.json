@@ -1,5 +1,12 @@
 [
   {
+    "slug": "2026-12-04-queue",
+    "ranOn": "2026-12-04",
+    "verdict": "unverifiable",
+    "detail": "ファクトチェックキューAPI（https://news.kazukikondo.com/api/factcheck/queue）はFACTCHECK_TOKEN未設定のため認証不可（空レスポンス）。キュー内容不明のためスキップ。本日分5件（IT就活3件・思考力1件・視野1件）はWebSearchで取得したURLのみを使用し手動検証済み。pos1 Amazon Ergo→dev.classmethod.jp/articles/amazon-ergo-awsreinvent/ 複数クエリ（AWS re:Invent 2026 Amazon Ergo open-weight model 1.1 trillion・Amazon Ergo MoE architecture Bedrock pricing）でclassmethod・TechCrunch・ITPro・GovInfoSecurity各ソースにて1.1兆パラメータMoE・1トークン550億アクティブ・Amazon Ergo Open Weight License・商用利用無償・Bedrock入力$1/百万トークン出力$3/百万トークン確認。pos2 Astral ty 1.0→astral.sh/blog/ty 複数クエリ（Astral ty 1.0 release Python type checker December 2026・ty 1.0 OpenAI 24x speedup 95% conformance）でsimonwillison.net・newreleases.ioにて2026-12-01リリース・95%適合（ベータ29%・mypy57%）・Pyrefly比1.46倍・Zuban比3.56倍・OpenAI中央値24倍高速化・ピークメモリ73%削減確認。pos3 Node.js Security Pre-alert→nodejs.org/en/blog/vulnerability/december-2026-security-releases 複数クエリ（Node.js December 2026 security release HIGH severity 22.x 24.x 26.x・Node.js security December 9 2026）でnodejs.org公式・CybersecurityNewsにて22.x/24.x/26.x全対象・HIGH評価・12月9日目安・20.x/25.xは対象外確認。pos4 Forbes Japan Thought Partner→forbesjapan.com/articles/detail/108653 複数クエリ（Forbes Japan Thought Partner CEO 意思決定 2026年11月・Forbes Japan AI委ねられる委ねられない 11月21日）で2026-11-21付・著書『Thought Partner』・AIを思考代行/思考鍛錬相手に使う社会的分断・CEOが委ねられるもの委ねられないもの確認。pos5 COP31→carbonbrief.org/?p=85281 複数クエリ（COP31 Antalya Turkey November 2026 outcomes adaptation finance mitigation・COP31 2026 final plenary 30 hours overtime 35 by 35）でCarbonBrief・IISD・mofa.go.jpにて11月9〜21日アンタルヤ・Murat Kurum議長・適応/ストックテイク/ファイナンス/公正な移行採択・緩和一本化失敗・最終本会議30時間超延長・35 by 35議論確認。",
+    "action": "キュー取得不可のためスキップ。本日の記事5件（IT就活3件・思考力1件・視野1件）を生成。LINE配信実施。"
+  },
+  {
     "slug": "2026-12-03-queue",
     "ranOn": "2026-12-03",
     "verdict": "unverifiable",

@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-04",
+  "label": "2026年12月4日 (金)",
+  "intro": "AWS re:Invent 2026でオープンウェイトモデル「Amazon Ergo」（<strong>1.1</strong>兆パラメータ）が登場し、AstralはRust製Pythonタイプチェッカー「ty」の<strong>1.0</strong>を本番推奨でリリース。COP31アンタルヤ会合は適応・金融の決定を採択したが、緩和目標での各国合意は持ち越しとなった。",
+  "sections": [
+    {
+      "key": "it",
+      "title": "IT就活ニュース",
+      "intro": null,
+      "articles": [
+        {
+          "position": 1,
+          "title": "Amazon、初のオープンウェイトAIモデル「Amazon Ergo」発表——1.1兆パラメータのMoEアーキテクチャ、コーディング・エージェントワークフロー向け",
+          "summary": "AmazonはAWS re:Invent 2026（<strong>2026年12月1日</strong>）で、同社初のオープンウェイトAIモデル「Amazon Ergo」を発表した。<strong>1.1</strong>兆パラメータのMixture-of-Expertsアーキテクチャで、1トークンあたり<strong>550</strong>億パラメータをアクティブ化し、コーディングおよび長期エージェントワークフローを主な用途として想定している。Amazon Ergo Open Weight Licenseのもとで商用利用・再配布が無償で許可され、Amazon Bedrockでの利用料金は入力<strong>1</strong>ドル/百万トークン、出力<strong>3</strong>ドル/百万トークンとされている。自社インフラにダウンロードして運用することも可能で、Trainium3SRチップ上での高速推論にも対応する。",
+          "sourceName": "classmethod Developers.IO",
+          "sourceUrl": "https://dev.classmethod.jp/articles/amazon-ergo-awsreinvent/",
+          "tags": ["AI", "技術トレンド", "AWS", "オープンウェイト"]
+        },
+        {
+          "position": 2,
+          "title": "Astral、Rust製Pythonタイプチェッカー「ty 1.0」リリース——適合率95%、OpenAIで中央値24倍高速化を達成",
+          "summary": "uv・ruffを開発するAstralが<strong>2026年12月1日</strong>、Python型チェッカー兼ランゲージサーバー「ty 1.0」を本番推奨として正式リリースした。Rustで実装されており、Pythonの型付け適合テストスイートで<strong>95</strong>%をパス（ベータ時は<strong>29</strong>%、mypyは<strong>57</strong>%）し、速度はPyreflyの<strong>1.46</strong>倍、Zubanの<strong>3.56</strong>倍を達成している。OpenAIが標準型チェッカーとして採用し、移行後は中央値で<strong>24</strong>倍の高速化とピークメモリ使用量の<strong>73</strong>%削減を達成したとAstralは報告している。`--fix` オプションによる自動修正機能も新たに加わった。",
+          "sourceName": "Astral Blog",
+          "sourceUrl": "https://astral.sh/blog/ty",
+          "tags": ["Python", "技術トレンド", "開発ツール", "Rust"]
+        },
+        {
+          "position": 3,
+          "title": "Node.js、高深刻度脆弱性を12月9日に修正予定——22.x・24.x・26.xの全アクティブ版が対象",
+          "summary": "Node.jsプロジェクトは<strong>2026年12月9日</strong>（水）前後に、22.x・24.x・26.xの全アクティブリリースラインを対象としたセキュリティアップデートを公開する予定だとプレアラートを発出した。最も深刻度の高い問題はHIGH評価で、3つのメジャーバージョン系列すべてが影響を受ける。発表された12月9日は「目安であり保証された日付ではない」とされており、当日以降まもなくのリリース可能性が示されている。サポート終了済みの20.xと25.xは対象外で、現役の3系列に絞ったアップデートとなる。",
+          "sourceName": "Node.js",
+          "sourceUrl": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+          "tags": ["セキュリティ", "技術トレンド", "Node.js"]
+        }
+      ]
+    },
+    {
+      "key": "thinking",
+      "title": "思考力を育てる",
+      "intro": "AI時代こそ、自分の思考力を鍛えるニュース。技術ニュースだけ追っていても本質的な力はつきません。",
+      "articles": [
+        {
+          "position": 4,
+          "title": "AIに委ねられるCEO判断と委ねられない判断——『Thought Partner』が問う思考の外部化",
+          "summary": "Forbes JAPANの<strong>2026年11月21日</strong>付記事は、著書『Thought Partner』を切り口にAI時代のリーダーの意思決定を考察する。「AIを思考の代行ツールとして使う人」と「AIを思考を鍛える相手として使う人」に社会が二分されつつあるという観察を軸に、CEOの判断のうち何をAIに委ね、何を委ねてはならないかを論じる内容だ。思考を外部化するAIの使い方と、思考力そのものを鍛えるための使い方の違いに焦点を当てている。",
+          "sourceName": "Forbes JAPAN",
+          "sourceUrl": "https://forbesjapan.com/articles/detail/108653",
+          "tags": ["思考力", "AI", "意思決定", "リーダーシップ"]
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "視野を広げる",
+      "intro": "視野を広げるためのニュース。IT就活生は技術に偏りがちなので、ここではあえてIT以外の話題も入れています。",
+      "articles": [
+        {
+          "position": 5,
+          "title": "COP31アンタルヤ（トルコ）閉幕——適応・金融は合意、緩和目標一本化は持ち越し、最終本会議は30時間超の延長",
+          "summary": "国連気候変動枠組条約第<strong>31</strong>回締約国会議（COP31）が<strong>2026年11月9〜21日</strong>にトルコ・アンタルヤで開催され、適応・グローバルストックテイク・ファイナンス・公正な移行に関する決定を採択して閉幕した。トルコのMurat Kurum議長が推進した気候行動強化に向けた横断的決定（緩和目標の一本化）は、表現をめぐる各国の対立で合意を得られずに廃案となった。最終本会議は予定終了から<strong>30</strong>時間以上に及ぶ延長審議となり、電力の最終エネルギー消費に占める割合を<strong>2035</strong>年までに<strong>35</strong>%に引き上げる「<strong>35</strong> by <strong>35</strong>」目標も議論されたが一本化には至らなかった。緩和目標での踏み込んだ合意は次回COP32への課題として積み残された形だ。",
+          "sourceName": "Carbon Brief",
+          "sourceUrl": "https://www.carbonbrief.org/?p=85281",
+          "tags": ["気候変動", "環境", "国際", "COP31"]
+        }
+      ]
+    }
+  ]
+}
