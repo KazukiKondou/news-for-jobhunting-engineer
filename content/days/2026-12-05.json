@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-05",
+  "label": "2026年12月5日 (土)",
+  "intro": "AWS re:Invent 2026ではIAMポリシーを自然言語から自動生成する「AWS Greenlight」がプレビュー公開され、DuckDBは<strong>100</strong>TBを超えるワークロードへの水平スケールアウトを発表した。Anthropicの「Claude Ship」は<strong>1</strong>PRあたり平均<strong>15</strong>〜<strong>25</strong>ドルでコードレビューを自動化し、GitHub CopilotはSupabase・Boxなど<strong>8</strong>サービスのコネクタを追加した。",
+  "sections": [
+    {
+      "key": "it",
+      "title": "IT就活ニュース",
+      "intro": null,
+      "articles": [
+        {
+          "position": 1,
+          "title": "AWS Greenlight、AIエージェント向けIAMポリシーを自動推論で生成——re:Invent 2026でプレビュー発表、平易な英語でセキュリティルールを記述可能",
+          "summary": "AmazonはAWS re:Invent 2026（<strong>2026年12月1日</strong>）で、AIエージェント向けのIAMポリシーを自動推論技術によって生成する新サービス「AWS Greenlight」をプレビュー発表した。IAMポリシーの複雑な権限設定を平易な英語で記述するだけで自動生成できるよう設計されており、KiroやClaude Code、Codexなど主要AIコーディングエージェントとの連携を想定している。自動推論（Automated Reasoning）エンジンが権限の過不足を検証するため、最小権限の原則を維持しながらポリシー設定の手間を削減できる。DevSecOpsやクラウドセキュリティを担うエンジニア職での活用が期待される技術として注目されている。",
+          "sourceName": "classmethod Developers.IO",
+          "sourceUrl": "https://dev.classmethod.jp/articles/aws-greenlight-automated-reasoning-preview/",
+          "tags": ["AWS", "技術トレンド", "セキュリティ", "AIエージェント"]
+        },
+        {
+          "position": 2,
+          "title": "DuckDB、100TBを超える水平スケールアウト機能を発表——Amazon AthenaがDuckDBエンジン採用、速度2倍・コスト50%削減をプレビュー",
+          "summary": "オープンソースの高速分析データベース「DuckDB」は<strong>2026年12月1日</strong>、単一ノードを超える水平スケールアウト機能「DuckDB Scales」を発表した。<strong>100</strong>TBを超えるクエリワークロードへの対応を目指す本機能は、従来の単一プロセスモデルを拡張し、複数ノードへの分散処理を実現する。同日、Amazon AthenaがDuckDBエンジンを採用したことも明らかになり、既存エンジンと比較して最大<strong>2</strong>倍の速度向上とコスト<strong>50</strong>%削減を達成したとAmazonはプレビュー段階で報告している。DuckDBのアーキテクチャと大規模データ処理の知識を持つデータエンジニアの需要増が見込まれる。",
+          "sourceName": "DuckDB Blog",
+          "sourceUrl": "https://duckdb.org/2026/12/01/duckdb-scales",
+          "tags": ["DuckDB", "技術トレンド", "データ分析", "AWS"]
+        },
+        {
+          "position": 3,
+          "title": "Anthropic、AIコードレビュー「Claude Ship」を発表——PR Steward・Claude Approvalsの3機能構成、1PR平均15〜25ドル",
+          "summary": "Anthropicは<strong>2026年11月23日</strong>、AIエージェントがコードのレビュー・修正・承認までを担う新サービス群「Claude Ship」を発表した。GA（一般提供）となった「Code Review」機能、プルリクエスト全体を管理する「PR Steward」、AIが直接マージ承認できる「Claude Approvals」（ベータ）の<strong>3</strong>機能で構成される。料金は<strong>1</strong>PRあたり平均<strong>15</strong>〜<strong>25</strong>ドルで、Team・Enterpriseプランが対象となる。AIがコードレビューを代行することで、シニアエンジニアのレビュー待ち時間短縮が期待される一方、コードレビューを学習機会として重視する若手エンジニアのキャリア形成への影響についても注目されている。",
+          "sourceName": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
+          "tags": ["Anthropic", "技術トレンド", "コードレビュー", "AIエージェント"]
+        },
+        {
+          "position": 4,
+          "title": "GitHub Copilot、Supabase・Box・Calendlyなど8サービスのコネクタを追加——全プランでパブリックプレビュー",
+          "summary": "GitHubは<strong>2026年11月18日</strong>、GitHub CopilotのMCP（モデルコンテキストプロトコル）コネクタ対応サービスをBox・Buildkite・Calendly・ClickUp・Mixpanel・Supabase・Webflow・Wixの<strong>8</strong>サービス追加した。これにより、Copilotから各サービスのデータや機能を参照・操作できるようになる。追加されたコネクタは個人・Team・Enterpriseを含む全Copilotプランでパブリックプレビューとして利用可能。開発ツールの統合が進むことで、エンジニアがIDEを離れずに外部サービスを操作できるワークフローが広がり、AIコーディングツールの深い活用が求められる現場のニーズに応える動きだ。",
+          "sourceName": "GitHub Changelog",
+          "sourceUrl": "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot",
+          "tags": ["GitHub", "技術トレンド", "Copilot", "開発ツール"]
+        }
+      ]
+    },
+    {
+      "key": "thinking",
+      "title": "思考力を育てる",
+      "intro": "AI時代こそ、自分の思考力を鍛えるニュース。技術ニュースだけ追っていても本質的な力はつきません。",
+      "articles": [
+        {
+          "position": 5,
+          "title": "AIに意思決定を委ね続けると人は判断力を失う——専門家が警鐘「認知的降伏」は静かに進む",
+          "summary": "AIへの意思決定依存が増すにつれ、人は自力で困難な判断を下す訓練機会を失っていくと専門家が警告している。Business Insider Japanが紹介した研究では、AIに思考を委ねて自分で判断しなくなる状態を「認知的降伏（Cognitive Surrender）」と名付け、その静かな進行を問題提起した。AIが便利なアドバイスを即座に返してくれるほど、人間は選択肢の吟味や自己内省を省略しがちになる。就職活動でAIに自己分析や意思決定を任せることで、自分の価値観や判断基準が曖昧になるリスクにも通じる知見だ。",
+          "sourceName": "Business Insider Japan",
+          "sourceUrl": "https://www.businessinsider.jp/article/2606-ai-reliance-decision-making-life-advice-cognitive-surrender/",
+          "tags": ["思考力", "AI", "意思決定", "認知科学"]
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "視野を広げる",
+      "intro": "視野を広げるためのニュース。IT就活生は技術に偏りがちなので、ここではあえてIT以外の話題も入れています。",
+      "articles": [
+        {
+          "position": 6,
+          "title": "仏人ランナー14人、チリ・タラパカ地上絵近くに無断侵入で起訴——「The Speed Project ATA26」レース中の出来事",
+          "summary": "チリ当局は<strong>2026年12月1日</strong>、タラパカ地方の地上絵（ジオグリフ）が描かれた文化遺産保護区域近くに無断侵入したとして、フランス人ランナー<strong>14</strong>人を起訴した。事件は砂漠縦断レース「The Speed Project ATA26」の開催中に発生したもので、参加選手がコースを外れて保護区内に立ち入ったとされる。スポンサーブランド「Shinzo Paris」は謝罪動画を公開したが、その後削除して物議を醸した。チリ当局は文化財の実際の損傷有無を現在調査中で、文化遺産を利用した商業イベント開催のあり方についても問われている。",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/1/french-athletes-face-charges-over-trespassing-on-chilean-geoglyph-site",
+          "tags": ["国際", "文化財", "スポーツ", "フランス"]
+        }
+      ]
+    }
+  ]
+}
