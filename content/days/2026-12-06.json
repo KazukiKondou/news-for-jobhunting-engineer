@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-06",
+  "label": "2026年12月6日 (日)",
+  "intro": "Amazon「Ergo」（<strong>1.1</strong>兆パラメータ）とAlibaba「Qwen4-35B-A3B」がオープンウェイトAIモデルを公開し、NVIDIAも「Nemotron 4 Super」を発表した。Docker VMM GA（Desktop <strong>4.101</strong>）とLaravel GoベータがGo開発環境を更新し、WMOは<strong>1950</strong>年以降最強のエルニーニョが海面水温を平年比<strong>3.6</strong>度超に押し上げ少なくとも<strong>2027</strong>年<strong>3</strong>月まで続くと予測した。",
+  "sections": [
+    {
+      "key": "it",
+      "title": "IT就活ニュース",
+      "intro": null,
+      "articles": [
+        {
+          "position": 1,
+          "title": "Amazon「Ergo」公開——1.1兆パラメータのオープンウェイトモデル、コーディングとAIエージェントに特化",
+          "summary": "AmazonはAWS re:Invent 2026の<strong>2026年12月1日</strong>、コーディングとAIエージェント向けに特化したオープンウェイトモデル「Ergo」を公開した。<strong>1.1</strong>兆パラメータのMoE構成で、推論時に活性化するパラメータは<strong>550</strong>億。コンテキストウィンドウは<strong>100</strong>万トークンで、重みはHugging Faceから商用利用可能な形で配布されている。Amazon Ergo Open-weights Licenseを採用し、Amazon Bedrockではインプット<strong>1</strong>ドル・アウトプット<strong>3</strong>ドル（<strong>100</strong>万トークンあたり）で提供、AIコーディングツール「Kiro」からも呼び出せる。",
+          "sourceName": "ITmedia NEWS",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/02/2000003627/",
+          "tags": ["技術トレンド", "Amazon", "オープンウェイト", "AIエージェント"]
+        },
+        {
+          "position": 2,
+          "title": "NVIDIA「Nemotron 4 Super」発表——長時間稼働のエンタープライズAIエージェント向けオープンモデル、2027年初頭提供予定",
+          "summary": "NVIDIAは<strong>2026年12月1日</strong>のGTC Washington, D.C.で、ソフトウェア開発・知識労働などの多段階タスクを自律的にこなすAIエージェント向け新世代モデル「Nemotron 4」ファミリーを発表した。最初のモデル「Nemotron 4 Super」は<strong>2027</strong>年初頭の提供予定で、長時間稼働するエンタープライズエージェントでもフロンティア級の精度を維持するよう設計されている。コーディング・数学・多言語のベンチマークで最大<strong>5</strong>倍のスループットをNVIDIAは報告している（同社主張）。Amazon Bedrock経由でも利用可能な形での提供が予告されている。",
+          "sourceName": "NVIDIA Newsroom",
+          "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+          "tags": ["技術トレンド", "NVIDIA", "AIエージェント", "オープンモデル"]
+        },
+        {
+          "position": 3,
+          "title": "Docker VMM GA——Docker Desktop 4.101で一般提供、コードベース検索がWSL 2比最大19.5倍速に",
+          "summary": "Dockerは<strong>2026年12月1日</strong>、独自開発の仮想化レイヤー「Docker VMM」をDocker Desktop <strong>4.101</strong>で一般提供（GA）した。対応プラットフォームはmacOS（Apple Silicon）・Windows（x86）・Linuxで、<strong>2026</strong>年<strong>8</strong>月のパブリックベータ以降初の正式版となる。一般的な作業で従来比約<strong>2</strong>倍の速度向上を実現し、大規模コードベースの検索ではWSL 2比で最大<strong>19.5</strong>倍のパフォーマンスを達成したとDockerは報告している。コンテナが使用しなくなったメモリをホストへ自動返却する機能も搭載され、既存ユーザーはSettings > General > Virtual Machine Managerから手動切り替えが可能だ。",
+          "sourceName": "Docker",
+          "sourceUrl": "https://www.docker.com/?p=96491",
+          "tags": ["技術トレンド", "Docker", "開発ツール", "仮想化"]
+        },
+        {
+          "position": 4,
+          "title": "Laravel Go ベータ版公開——Go言語向けフルスタックフレームワーク、MITライセンスで無償提供",
+          "summary": "LaravelチームはGo言語向けのフルスタックWebフレームワーク「Laravel Go」の初のベータ版を<strong>2026年12月2日</strong>にMITライセンスで公開した。Go標準の「net/http」を土台にしており、ルーティング・ミドルウェア・セッション・認証・DBモデル・キュー・メール・ワークフロー・テスト支援を備える。PHP版Laravel RustとAPIの構文をそのままコピーするのではなく、Goのシンプルさの哲学を重視した設計方針を採用している。動作要件はGo <strong>1.27</strong>以上・Node.js LTS・Gitで、現在は<strong>0.x</strong>系のベータのためGA（<strong>1.0</strong>）までAPIが変わる可能性がある。",
+          "sourceName": "Laravel Blog",
+          "sourceUrl": "https://laravel.com/blog/introducing-laravel-for-go",
+          "tags": ["技術トレンド", "Laravel", "Go", "フレームワーク"]
+        },
+        {
+          "position": 5,
+          "title": "Alibaba「Qwen4-35B-A3B」公開——35Bパラメータ・100万トークンコンテキスト対応のマルチモーダルMoE",
+          "summary": "Alibabaは<strong>2026年12月4日</strong>、Qwen4ファミリー初のオープンウェイトモデル「Qwen4-35B-A3B」をApache <strong>2.0</strong>ライセンスで公開した。総パラメータ<strong>35</strong>B・トークンごとに<strong>3</strong>Bが活性化するMoE構成で、コンテキストウィンドウはネイティブで<strong>100</strong>万トークン。テキスト・画像・動画を単一チェックポイントで処理できるマルチモーダル設計で、4bit量子化版は<strong>24</strong>GBのGPUや搭載Macでも動作する。Alibabaの自己申告では同規模オープンウェイトモデルを<strong>8</strong>つのベンチマークすべてで上回るとされているが、独立した検証結果は未公表。",
+          "sourceName": "MarkTechPost",
+          "sourceUrl": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+          "tags": ["技術トレンド", "Alibaba", "オープンウェイト", "マルチモーダル"]
+        }
+      ]
+    },
+    {
+      "key": "thinking",
+      "title": "思考力を育てる",
+      "intro": "AI時代こそ、自分の思考力を鍛えるニュース。技術ニュースだけ追っていても本質的な力はつきません。",
+      "articles": [
+        {
+          "position": 6,
+          "title": "AIの「もっともらしい説明」が判断力を下げる——安易な追従に陥らないための2つの実践",
+          "summary": "ハーバード・ビジネス・スクール、MIT、ワシントン大学の研究者が、AIの推奨に「経緯の説明」を付与した場合の意思決定への影響を検証した。結果として、説明があると評価者はAIの誤った推奨を却下する可能性がむしろ低くなることが示された——つまりAIが「もっともらしい理由」を添えることで、人間の独立した判断が抑制される。研究者は対策として「構造化された探究心」と「意図的な異論の提起」を組み合わせる実践を提唱している。AIをツールとして使いこなすには、AIの説明を受け取る側の批判的思考を意識的に鍛える必要があるという知見だ。",
+          "sourceName": "DIAMOND ハーバード・ビジネス・レビュー",
+          "sourceUrl": "https://dhbr.diamond.jp/articles/-/14761",
+          "tags": ["思考力", "AI", "意思決定", "認知科学"]
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "視野を広げる",
+      "intro": "視野を広げるためのニュース。IT就活生は技術に偏りがちなので、ここではあえてIT以外の話題も入れています。",
+      "articles": [
+        {
+          "position": 7,
+          "title": "WMO、観測史上最強のエルニーニョを確認——海面水温が平年比3.6度超、ピークは2026年12月〜2027年1月",
+          "summary": "世界気象機関（WMO）は<strong>2026年12月3日</strong>、現在のエルニーニョが<strong>1950</strong>年の近代的観測開始以来最強であることを確認した。中部〜東部赤道太平洋の海面水温が平年比平均<strong>3.6</strong>度超の高さとなり、ピークは<strong>2026</strong>年<strong>12</strong>月〜<strong>2027</strong>年<strong>1</strong>月の見込みだ。<strong>2027</strong>年<strong>3</strong>月まで継続する確率はほぼ<strong>100</strong>%と予測されている。すでに南米ではペルーとエクアドルが洪水・豪雨で非常事態を宣言し、他の中南米諸国では干ばつへの備えが進んでいる。WMOは、現象が弱まった後も気温・降水量・海洋生態系への影響が長期間続くと警告している。",
+          "sourceName": "WMO",
+          "sourceUrl": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
+          "tags": ["国際", "気候", "環境", "科学"]
+        }
+      ]
+    }
+  ]
+}
