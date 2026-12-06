@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-07",
+  "label": "2026年12月7日 (月)",
+  "intro": "Next.js <strong>16.5</strong>はTurbopackのコールドコンパイルを<strong>76</strong>%高速化し実験的Goルートを導入、Astral ty <strong>1.0</strong>はOpenAIで<strong>24</strong>倍の高速化を達成した。LayerXはセキュリティ人材向けSO新設と月額<strong>2</strong>万円オンコール手当を<strong>12</strong>月に開始し、AWSはAurora PostgreSQLのDB分岐機能を約<strong>100</strong>秒で作成可能なプレビューとして公開した。<strong>15</strong>歳の渡辺大睦はスノーボードW杯ビッグエアで日本勢表彰台独占の初優勝を飾った。",
+  "sections": [
+    {
+      "key": "it",
+      "title": "IT就活ニュース",
+      "intro": null,
+      "articles": [
+        {
+          "position": 1,
+          "title": "LayerX、セキュリティ人材向けにストックオプション新設——オンコール手当を月額2万円で12月開始",
+          "summary": "LayerXは<strong>2026年12月3日</strong>、セキュリティ人材を対象としたストックオプション制度の新設を発表した。事業が成長した段階でも専門性の高いキーパーソンに対して中長期の事業価値向上を分かち合う仕組みを整えると明記している。同時に、オンコール（呼出待機）に従事するエンジニアへ月額<strong>2</strong>万円の手当を<strong>2026年12月</strong>から支給することも公表した。バクラクなどのプロダクトセキュリティを担うエンジニアの採用・定着を重視する方針を制度として示した形だ。",
+          "sourceName": "LayerX",
+          "sourceUrl": "https://layerx.co.jp/news/202612030800/",
+          "tags": ["採用", "LayerX", "セキュリティ", "待遇"]
+        },
+        {
+          "position": 2,
+          "title": "Next.js 16.5リリース——Turbopack76%高速化、実験的GoルートとCI自動アップグレードを追加",
+          "summary": "VercelはReactフレームワーク「Next.js <strong>16.5</strong>」を<strong>2026年12月2日</strong>にリリースした。Rust製バンドラーTurbopackのコールドコンパイルが<strong>76</strong>%高速化されメモリ消費も<strong>38</strong>%削減。実験的機能としてroute.goによるGoルートハンドラが追加され、実験的な新Goサーバー（`--experimental-new-server`）をin-processで実行できる。AIエージェントがGitHub Actionsワークフロー経由でフレームワークをアップグレードするCI対応の`next upgrade --ci`も新設された。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+          "tags": ["技術トレンド", "Next.js", "Vercel", "Turbopack", "Go"]
+        },
+        {
+          "position": 3,
+          "title": "Astral、ty 1.0をリリース——OpenAIが標準採用、移行後に24倍高速化",
+          "summary": "Astralは<strong>2026年12月1日</strong>、Rust製Pythonタイプチェッカー兼言語サーバー「ty <strong>1.0</strong>」を正式リリースした。OpenAIが社内の標準タイプチェッカーとして採用し、移行後は中央値ベースで<strong>24</strong>倍の高速化とピーク時メモリ使用量<strong>73</strong>%削減を達成したとAstralは報告している。今回の1.0ではジェネリクスソルバーの刷新と双方向型推論が実装され、typing適合スイートの誤検知（false positive）がベータ時の<strong>224</strong>件から<strong>14</strong>件に、見逃し（false negative）が<strong>405</strong>件から<strong>13</strong>件に削減された。PydanticやDjangoなど主要ライブラリへの組み込みサポートも提供され、`uv tool install ty`でインストールできる。",
+          "sourceName": "Astral",
+          "sourceUrl": "https://astral.sh/blog/ty-1.0",
+          "tags": ["技術トレンド", "Python", "型チェック", "Rust", "Astral"]
+        },
+        {
+          "position": 4,
+          "title": "VS Code 1.149リリース——ビルトインPDFビューア搭載、WASMハイライタで2〜3倍高速化",
+          "summary": "MicrosoftはVisual Studio Code <strong>1.149</strong>を<strong>2026年12月2日</strong>にリリースした。最大の変更はビルトインPDFビューアで、テキスト検索・ズーム・アウトライン表示に対応したレドオンリービューアがデスクトップ版とWeb版で利用可能になった。パフォーマンス面では実験的にWASMベースのシンタックスハイライタ（ほとんどの言語でトークナイズが<strong>2〜3</strong>倍高速）とGPUアクセラレーション対応レンダラが追加された。AIエージェント開発向けにはモデルルーターをフォーム操作で構築・管理できるUIが加わり、Dev ContainerでのGit認証情報転送もサポートされた。",
+          "sourceName": "Visual Studio Code",
+          "sourceUrl": "https://code.visualstudio.com/updates/v1_149",
+          "tags": ["技術トレンド", "VSCode", "Microsoft", "開発ツール"]
+        },
+        {
+          "position": 5,
+          "title": "AWS、Aurora PostgreSQLでDB分岐をプレビュー——コピーオンライトで約100秒、AIエージェント向け",
+          "summary": "AWSは<strong>2026年12月2日</strong>のAWS re:Inventで、Amazon Aurora PostgreSQLのデータベースブランチング機能をプレビュー公開した。コピーオンライト型ストレージを用いてプロダクションDBの隔離された書き込み可能なコピーをおよそ<strong>100</strong>秒で作成できる。作成したブランチはTTLによる自動削除（デフォルト<strong>1</strong>日）とアイドル<strong>10</strong>分で自動一時停止（Aurora Serverless v2）に対応し、一時テスト環境やAIコーディングエージェントからの利用を主なユースケースとしている。今回はブランチング以外にデータグループ・クラスタグループ・IcebergテーブルへのIcebergレプリケーションの計<strong>4</strong>機能が同時プレビュー開始となった。",
+          "sourceName": "DevelopersIO",
+          "sourceUrl": "https://dev.classmethod.jp/articles/aurora-postgresql-database-branching/",
+          "tags": ["技術トレンド", "AWS", "Aurora", "データベース", "AIエージェント"]
+        }
+      ]
+    },
+    {
+      "key": "thinking",
+      "title": "思考力を育てる",
+      "intro": "AI時代こそ、自分の思考力を鍛えるニュース。技術ニュースだけ追っていても本質的な力はつきません。",
+      "articles": [
+        {
+          "position": 6,
+          "title": "直観は「経験のデータベース」から導かれる——AI時代に重要性が増す認知科学的論考",
+          "summary": "DIAMOND ハーバード・ビジネス・レビュー<strong>2026</strong>年<strong>12</strong>月号の特集「リーダーの直観力」では、直観を「瞬時のひらめき」ではなく「経験というデータベースから導き出される能力」として論じる。AIやビッグデータが普及するほど機械が担うデータ処理が増える一方で、豊富な経験と徹底した準備から生まれる直観的判断の重要性が高まるという見方が示されている。直観は才能ではなく経験の蓄積とパターン認識によって形成されるものであり、ひらめきとは構造が異なる。今号では柳井正氏や梅原大吾氏の事例からも「直観が機能する条件と状況」が検証されている。",
+          "sourceName": "DIAMOND ハーバード・ビジネス・レビュー",
+          "sourceUrl": "https://dhbr.diamond.jp/articles/-/15055",
+          "tags": ["思考力", "直観", "意思決定", "認知科学", "DHBR"]
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "視野を広げる",
+      "intro": "視野を広げるためのニュース。IT就活生は技術に偏りがちなので、ここではあえてIT以外の話題も入れています。",
+      "articles": [
+        {
+          "position": 7,
+          "title": "15歳の渡辺大睦がスノーボードW杯初V——日本勢が表彰台独占、史上最年少記録",
+          "summary": "スノーボードFISワールドカップ・ビッグエア第<strong>2</strong>戦が<strong>2026年12月5日</strong>に中国・北京で開催され、男子は<strong>15</strong>歳の渡辺大睦が1本目<strong>89.50</strong>点・2本目<strong>94.25</strong>点の合計<strong>183.75</strong>点で初優勝を飾った。国際スキー・スノーボード連盟（FIS）によると同種目W杯史上最年少優勝記録となる。荻原大翔が<strong>2</strong>位、宮村結斗が<strong>3</strong>位と日本勢が表彰台を独占した。W杯<strong>2</strong>戦目での優勝で、前週インスブルック大会のデビュー戦では<strong>5</strong>位だった。",
+          "sourceName": "中日新聞",
+          "sourceUrl": "https://www.chunichi.co.jp/article/1349522",
+          "tags": ["スポーツ", "スノーボード", "W杯", "若手"]
+        }
+      ]
+    }
+  ]
+}
