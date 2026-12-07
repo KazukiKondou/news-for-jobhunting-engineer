@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-08",
+  "label": "2026年12月8日 (火)",
+  "intro": "TypeScript <strong>7.1</strong> RCがソースフェーズインポートとes<strong>2026</strong>安定ターゲット追加で登場し安定版は12月中旬予定、LaravelがGo言語対応ベータをMITライセンスで公開、LAPRAS調査ではWebアプリエンジニア求人が基準月比<strong>204.2</strong>と2倍超、理研は人工冬眠中の腸内細菌変化が体温低下に起因することをCell Reportsで発表した。",
+  "sections": [
+    {
+      "key": "it",
+      "title": "IT就活ニュース",
+      "intro": null,
+      "articles": [
+        {
+          "position": 1,
+          "title": "TypeScript 7.1 RCリリース——ソースフェーズインポート・es2026安定化、安定版は12月中旬予定",
+          "summary": "MicrosoftはTypeScript <strong>7.1</strong>のリリース候補（RC）を<strong>2026年12月4日</strong>ごろ公開した。TC39提案「ソースフェーズインポート」が実装され、主にWASMモジュールを対象とした新構文でモジュールをソースとして取り込む機能が加わった。--target / --lib オプションには es<strong>2026</strong> が安定ターゲットとして追加され、.vueや.svelteといったファイル内に埋め込まれたコードを型チェックするコンテンツマッパーもサポートされた。ブラウザやWASIランタイム上でTypeScriptを動かす実験的WASMパッケージも同梱され、安定版は<strong>12月中旬</strong>に公開予定。インストールは npm install -D typescript@rc で行える。",
+          "sourceName": "Microsoft TypeScript Blog",
+          "sourceUrl": "https://devblogs.microsoft.com/typescript/?p=5512",
+          "tags": ["技術トレンド", "TypeScript", "Microsoft", "言語"]
+        },
+        {
+          "position": 2,
+          "title": "GitHub Copilot コードレビューに脆弱性・ライセンススキャンをプレビュー追加——デフォルトOFF、公開プレビュー",
+          "summary": "GitHubは<strong>2026年12月3日</strong>、GitHub Copilotのコードレビュー機能にオプションの脆弱性スキャンとライセンススキャンをパブリックプレビューで追加した。脆弱性スキャンは新規追加・更新されたパッケージをGitHub Advisory Databaseと照合するが、低深刻度の勧告はスキップされる。ライセンススキャンはビルトインの許可リストに基づき、リスト外のライセンスや情報が欠損しているパッケージにフラグを立てる。いずれもデフォルトでオフになっており、カスタムルールが必要な場合はGitHubが別途提供するオープンソースライセンスコンプライアンス機能を使う必要がある。",
+          "sourceName": "hysenlabs.com",
+          "sourceUrl": "https://hysenlabs.com/news/2026-12-03/github-copilot-previews-dependency-vulnerability-and-license",
+          "tags": ["技術トレンド", "GitHub", "Copilot", "セキュリティ", "OSS"]
+        },
+        {
+          "position": 3,
+          "title": "Laravel、Go言語対応ベータを公開——MIT、標準net/http採用、Go 1.27以上",
+          "summary": "Taylor Otwellは<strong>2026年12月2日</strong>（Laravel Rust公開の翌日）、「Laravel Go」の初ベータをMITライセンスで公開した。Go標準の net/http パッケージとgoroutineの上に直接構築されており、サードパーティのGoフレームワークへの依存はない。ルーティング・ミドルウェア・セッション・認証・DBモデル・キュー・メール・ワークフロー・テストヘルパーを標準装備し、Go <strong>1.27</strong>以上を要件とする。現在は<strong>0.x</strong>段階のため<strong>1.0</strong>までAPIが変更される可能性があり、コードはlaravel/goリポジトリで公開されている。",
+          "sourceName": "Laravel",
+          "sourceUrl": "https://laravel.com/blog/introducing-laravel-for-go",
+          "tags": ["技術トレンド", "Go", "Laravel", "フレームワーク"]
+        },
+        {
+          "position": 4,
+          "title": "LAPRAS調査：Webアプリエンジニア求人が基準月比204.2と2倍超——14職種の需給・年収推移を公開",
+          "summary": "LAPRASは<strong>2026年12月7日</strong>、ITエンジニア<strong>14</strong>職種の求人数と提示年収の推移（2025年1月〜2026年10月）をまとめた調査レポートをPR TIMESで公開した。Webアプリケーションエンジニアの求人数は基準月比<strong>204.2</strong>と2倍超の水準が続き、バックエンドエンジニアも<strong>165.7</strong>と底堅い需要を維持している。開発・プラットフォーム・マネジメント・AI領域をカバーし、採用要件やオファー年収を見直す際の参考データとして公開された。",
+          "sourceName": "LAPRAS",
+          "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000168.000024729.html",
+          "tags": ["採用", "エンジニア市場", "年収", "LAPRAS"]
+        }
+      ]
+    },
+    {
+      "key": "thinking",
+      "title": "思考力を育てる",
+      "intro": "AI時代こそ、自分の思考力を鍛えるニュース。技術ニュースだけ追っていても本質的な力はつきません。",
+      "articles": [
+        {
+          "position": 5,
+          "title": "AIに思考を委ねるな——「困難な過程での苦闘」こそが認知成長の源泉という問い直し",
+          "summary": "Forbes JAPAN（<strong>2026年12月2日</strong>）は、AIへの思考の委譲に警鐘を鳴らす論考を掲載した。冒頭で、困難な過程でみずから苦闘することには意味があるという考えをケネディ大統領やライナー・マリア・リルケの言葉を引きながら示す。AIが高品質な成果物を即座に生成できる現代において「自分は何者になろうとしているのか」と自問することの重要性を問いかけており、成果物を外部委託できる便利さと思考の主体性を失うことのトレードオフを論じている。",
+          "sourceName": "Forbes JAPAN",
+          "sourceUrl": "https://forbesjapan.com/articles/detail/109159",
+          "tags": ["思考力", "AI", "認知", "自律性"]
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "視野を広げる",
+      "intro": "視野を広げるためのニュース。IT就活生は技術に偏りがちなので、ここではあえてIT以外の話題も入れています。",
+      "articles": [
+        {
+          "position": 6,
+          "title": "理研、人工冬眠と腸内細菌変化を解明——低体温が主因、回復後は元に戻ると判明",
+          "summary": "理化学研究所は<strong>2026年12月2日</strong>、マウスの人工冬眠中に腸内細菌叢の種類と割合が大きく変化することを明らかにしたプレスリリースを公開した。絶食や麻酔による低体温との比較実験から、代謝の低下よりも<strong>体温の低下</strong>自体が腸内細菌組成の変化をもたらす主要因であることが示された。人工冬眠から回復すると腸内細菌の変化は元に戻り、観察期間中に腸組織への明らかな損傷は見られなかった。同研究は科学誌「Cell Reports」オンライン版（<strong>11月19日</strong>付）に掲載されている。",
+          "sourceName": "理化学研究所",
+          "sourceUrl": "https://www.riken.jp/press/2026/20261202_2/index.html",
+          "tags": ["科学", "生物学", "腸内細菌", "理研"]
+        }
+      ]
+    }
+  ]
+}
