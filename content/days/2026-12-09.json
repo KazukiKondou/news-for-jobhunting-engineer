@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-09",
+  "label": "2026年12月9日 (水)",
+  "intro": "Next.js <strong>16.5</strong>がGo言語ルート対応でCPU時間<strong>81</strong>%削減、Node.js <strong>22/24/26</strong>系にHIGH脆弱性修正が本日公開、Cloudflareが耐量子暗号移行を<strong>2027</strong>年末へ<strong>2</strong>年前倒し、東大は培養骨格筋の収縮力を<strong>16</strong>倍に高める新技術を開発した。",
+  "sections": [
+    {
+      "key": "it",
+      "title": "IT就活ニュース",
+      "intro": null,
+      "articles": [
+        {
+          "position": 1,
+          "title": "Next.js 16.5、Go言語ルートを実験的導入——route.goでCPU時間81%削減",
+          "summary": "Vercelは<strong>2026年12月2日</strong>、Next.js <strong>16.5</strong>でApp RouterのルートハンドラをGo言語で記述できる「route.go」を実験的機能として導入したと公式ブログで発表した。Go標準ライブラリのnet/httpを使用し、<strong>200</strong>リクエストの本番負荷テストでCPU時間が従来のroute.tsと比べ<strong>81</strong>%削減されると公表している。有効化にはGo <strong>1.24</strong>以上のインストールとnext.config.tsのexperimental.goRoutesをtrueにする設定が必要で、動的ルート専用となり静的エクスポート・ISR・WebSocket upgradesは非対応。これはnext startサーバーをGo言語で書き直す取り組みの第1段階と位置付けられている。",
+          "sourceName": "CodeZine",
+          "sourceUrl": "https://codezine.jp/news/detail/30590",
+          "tags": ["技術トレンド", "フロントエンド", "Next.js", "Go"]
+        },
+        {
+          "position": 2,
+          "title": "Node.js 22・24・26にHIGH深刻度脆弱性——12月9日にセキュリティリリース公開",
+          "summary": "Node.jsプロジェクトは<strong>2026年12月9日</strong>（水）、22.x・24.x・<strong>26.x</strong>の全アクティブリリースラインに対して新バージョンを公開し、セキュリティ脆弱性に対処した。修正される最高深刻度はHIGHと事前告知されており、CVEの詳細はリリース当日に公開される。影響を受けるサブシステムの詳細はリリースノートに記載されており、Node.jsを本番環境で運用している組織はバージョンアップが推奨される。",
+          "sourceName": "Node.js",
+          "sourceUrl": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+          "tags": ["技術トレンド", "セキュリティ", "Node.js"]
+        },
+        {
+          "position": 3,
+          "title": "AWS Continuum for agents プレビュー——複数クラウドのAIエージェントを自動検出・管理",
+          "summary": "AWSはAWS re:Invent <strong>2026</strong>で「AWS Continuum for agents」のプレビュー公開を発表した。AWS・Azure・Google Cloud上で稼働するすべてのAIエージェントを自動的に検出し、一元的に把握する機能で、いわゆる「野良AIエージェント」の管理を目的としている。複数クラウドに散在するエージェントを横断的に可視化し、ガバナンスを確保する仕組みとして位置付けられている。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+          "tags": ["技術トレンド", "クラウド", "AI", "AWS"]
+        },
+        {
+          "position": 4,
+          "title": "Cloudflare、耐量子暗号への完全移行を2027年末に2年前倒し",
+          "summary": "Cloudflareは<strong>2026年12月3日</strong>（米国時間）、耐量子暗号（PQC）への全面移行目標を従来の<strong>2029</strong>年から<strong>2027</strong>年末へ2年前倒しすると発表した。<strong>2026</strong>年末までに社内の認証局を含む主要システムをPQCに対応させ、<strong>2027</strong>年第1四半期末にはWeb PKI向けMerkle Tree Certificates発行体制を整える計画。前倒しの背景には米政府3機関の声明とAIによる暗号研究の進展があり、Amazon・Anthropic・Apple・Google・Microsoftを含む9社が同時期に耐量子暗号移行を加速する共同声明を出した。",
+          "sourceName": "Impress Watch",
+          "sourceUrl": "https://www.watch.impress.co.jp/docs/news/2161826.html",
+          "tags": ["技術トレンド", "セキュリティ", "暗号", "Cloudflare"]
+        },
+        {
+          "position": 5,
+          "title": "GitHub Actions、公開リポジトリのpull_request_targetを12月2日からデフォルトブロック",
+          "summary": "GitHubは<strong>2026年12月2日</strong>から、公開リポジトリにおけるGitHub Actionsのpull_request_targetイベントのワークフローを、明示的なイベントポリシーで許可しない限りデフォルトでブロックする仕様に変更した。pull_request_targetはベースリポジトリのコンテキストで動作しシークレットにアクセスできるため、フォークから送られた信頼されていないコードがパイプラインを侵害する「pwn request」攻撃の経路となっていた。対応方法はより安全なpull_requestイベントへの変更か、pull_request_targetを明示的に許可するEvent Policyの設定の2択。プライベートリポジトリと内部リポジトリは影響を受けない。",
+          "sourceName": "DevelopersIO (Classmethod)",
+          "sourceUrl": "https://dev.classmethod.jp/articles/github-actions-pull-request-target-pwn-request/",
+          "tags": ["技術トレンド", "GitHub", "CI/CD", "セキュリティ"]
+        }
+      ]
+    },
+    {
+      "key": "thinking",
+      "title": "思考力を育てる",
+      "intro": "AI時代こそ、自分の思考力を鍛えるニュース。技術ニュースだけ追っていても本質的な力はつきません。",
+      "articles": [
+        {
+          "position": 6,
+          "title": "経験豊富なアーキテクトほど危ない——設計判断をゆがめる4つの認知バイアス",
+          "summary": "ITmedia エンタープライズは<strong>2026年12月4日</strong>、ソフトウェアアーキテクトの設計判断を歪める認知バイアスを解説する連載「ディシジョン・ドリブン・アーキテクチャ AI時代の『決める』技術」を公開した。今回取り上げられたのはアンカリング・確証・サンクコスト・バンドワゴンの<strong>4</strong>種で、検討初期にKafkaの話を聞いただけでSQSとの比較が無意識にKafka寄りになる例など、IT現場に即した具体例が示された。生成AIが問いを設計する側の確証バイアスを強め、AIがその方向に沿った情報を足して偏りを強化しうるという点も指摘されている。次回は楽観・現状維持・権威の<strong>3</strong>種を扱うと予告されている。",
+          "sourceName": "ITmedia エンタープライズ",
+          "sourceUrl": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news006.html",
+          "tags": ["思考力", "認知バイアス", "アーキテクチャ", "意思決定"]
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "視野を広げる",
+      "intro": "視野を広げるためのニュース。IT就活生は技術に偏りがちなので、ここではあえてIT以外の話題も入れています。",
+      "articles": [
+        {
+          "position": 7,
+          "title": "東大、培養筋肉の収縮力を16倍に高める新技術——100円玉を持ち上げるバイオロボット実証",
+          "summary": "東京大学の竹内昌治教授らの研究グループは<strong>2026年12月3日</strong>、培養骨格筋組織の収縮力を従来比約<strong>16</strong>倍に高める技術を開発したと発表した。「NODAカクテル」と名付けた培地添加剤により骨格筋組織の成熟を促すことに成功し、培養骨格筋組織6本を<strong>5</strong>層に積み重ねると約<strong>55</strong>mNの収縮力が得られ、約<strong>5</strong>gの金属コインを持ち上げることを実証した。研究成果は米科学誌「Science Advances」に掲載されており、より複雑な動作が可能なバイオハイブリッドロボットや医療・創薬分野への応用が期待される。",
+          "sourceName": "科学技術振興機構 (JST)",
+          "sourceUrl": "https://www.jst.go.jp/pr/announce/20261203/index.html",
+          "tags": ["科学", "バイオ", "ロボット", "東京大学"]
+        }
+      ]
+    }
+  ]
+}
