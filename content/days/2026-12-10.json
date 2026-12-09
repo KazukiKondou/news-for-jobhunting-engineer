@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-10",
+  "label": "2026年12月10日 (木)",
+  "intro": "AWSがオープンウェイト推論モデル「Amazon Ergo」を公開し毎秒<strong>400</strong>トークンの生成速度を発表、DatadogがPostgreSQLプロキシ「PG Proxy」を本番月間<strong>4兆</strong>件実績でOSS公開、ガートナーは<strong>2030</strong>年までに7割の企業がAIエージェント向けサンドボックスを導入すると予測、本日<strong>12</strong>月<strong>10</strong>日はストックホルムでノーベル化学賞授賞式（硤合憲三名誉教授）。",
+  "sections": [
+    {
+      "key": "it",
+      "title": "IT就活ニュース",
+      "intro": null,
+      "articles": [
+        {
+          "position": 1,
+          "title": "AWS、オープンウェイト推論モデル「Amazon Ergo」をHugging Faceで公開——毎秒400トークン、API料金は入力1ドル",
+          "summary": "AWSはAWS re:Invent <strong>2026</strong>のCEOキーノートでオープンウェイト推論モデル「Amazon Ergo」の公開を発表し、Hugging Faceから無料ダウンロード可能にした。MoE（Mixture of Experts）構成で総パラメータ数<strong>1.1兆</strong>（アクティブ<strong>55</strong>B）、最大文脈長<strong>100万</strong>トークン、毎秒<strong>400</strong>トークンの生成速度を持つ。APIの料金は入力<strong>100万</strong>トークンあたり<strong>1</strong>ドル、出力<strong>3</strong>ドル。高速・高性能版「Ergo Turbo」はAmazon Bedrockで限定プレビュー中。ソフトウェア開発・AIエージェント用途に最適化されている。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
+          "tags": ["技術トレンド", "AI", "モデル", "AWS"]
+        },
+        {
+          "position": 2,
+          "title": "Datadog、PostgreSQL向けプロキシ「PG Proxy」をOSS公開——本番月間4兆件処理の実績",
+          "summary": "DatadogはGo製のPostgreSQLプロキシ「PG Proxy」をオープンソースで公開した。コネクションプーリング・ロードバランシング・ヘルスチェックを<strong>1</strong>ツールに統合し、従来のPgBouncer・HAProxy・Envoyの<strong>3</strong>本立て構成を置き換えられる設計。読み書きの自動振り分けとOpenTelemetry/Datadog Tracingとの統合に対応している。Datadogは本番環境での月間<strong>4兆</strong>件の処理実績を公表しており、大規模PostgreSQL運用での信頼性を裏付けとして示している。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html",
+          "tags": ["技術トレンド", "OSS", "PostgreSQL", "Datadog"]
+        },
+        {
+          "position": 3,
+          "title": "HashiCorp共同創業者Hashimoto氏開発の「Rex」Mac版正式リリース——14万人超のベータを経て全開放",
+          "summary": "HashiCorp共同創業者のMitchell Hashimoto氏が主導するSuperlogicalが開発したターミナルアプリ「Rex」のMac版が正式リリースされ、Windows版もアーリーアクセスで提供開始した。累計<strong>14</strong>万人超のベータ招待を経て全ユーザーへの開放となった。セッションはRexサーバー上で動作しウィンドウを閉じてもセッションが持続し、別端末からの再接続も可能な設計。無料で提供され、テレメトリデータを収集しない。LinuxサーバーはGoで実装されている。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/rexmacwindows.html",
+          "tags": ["技術トレンド", "ツール", "ターミナル", "OSS"]
+        },
+        {
+          "position": 4,
+          "title": "ガートナー、2030年に7割の企業がAIエージェント向けサンドボックス導入と予測——SDLC再構築の6トレンド",
+          "summary": "米ガートナーは2026年以降のソフトウェアエンジニアリングの重要トレンドとして「SDLCにおけるAI活用」と「AI向けSDLC」の2分野<strong>6</strong>トレンドを発表した。<strong>2030</strong>年までに7割の企業がAIエージェント向けのサンドボックス環境を導入すると予測。エージェントへの指示品質を管理する「ハーネスエンジニアリング」がコード品質を左右するとの見解を示した。評価駆動型開発（Eval-Driven Development）が<strong>2028</strong>年までに7割のチームに普及するとも予測している。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
+          "tags": ["技術トレンド", "AI", "エンジニアリング", "Gartner"]
+        },
+        {
+          "position": 5,
+          "title": "AIがコードの半分超を書く組織、脆弱性の71%を90日以内に対応——500人調査",
+          "summary": "Mend.ioが大企業のセキュリティ担当者<strong>500</strong>人を対象に行った調査（2026年9〜10月実施）によると、AIが本番コードの半分以上を書く組織では脆弱性の<strong>71</strong>%を<strong>90</strong>日以内に処理できていたのに対し、AI活用が少ない組織では<strong>28</strong>%にとどまった。重大脆弱性のリリース前修正ポリシーを定めていない組織が<strong>25</strong>%存在することも判明した。AI活用が進む組織ではセキュリティ人員が増加した割合も<strong>46</strong>%と、非AI活用組織の<strong>17</strong>%を大きく上回った。",
+          "sourceName": "ITmedia エンタープライズ",
+          "sourceUrl": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news080.html",
+          "tags": ["技術トレンド", "セキュリティ", "AI"]
+        }
+      ]
+    },
+    {
+      "key": "thinking",
+      "title": "思考力を育てる",
+      "intro": "AI時代こそ、自分の思考力を鍛えるニュース。技術ニュースだけ追っていても本質的な力はつきません。",
+      "articles": [
+        {
+          "position": 6,
+          "title": "DHBR12月号「直観力」特集——柳井氏が語る「直観は決めるための道具」",
+          "summary": "DIAMONDハーバード・ビジネス・レビュー<strong>2026</strong>年<strong>12</strong>月号は「リーダーの直観力：経験を武器に本質を捉える」を特集し、ファーストリテイリング・柳井正氏のインタビューを掲載した。柳井氏は直観を「決断の道具」と位置付け、前例のない状況での本質把握と覚悟ある決断の重要性を語っている。一橋大学の鈴木真介教授の論考では、直観は「経験という内的データベース」から引き出される能力と定義され、経験の量・多様性・計画的内省によって訓練可能だと論じる。生成AIが判断の質の差を縮める中、自分の直観力を磨くことが判断力の源泉になるという視点が示される。",
+          "sourceName": "DIAMONDハーバード・ビジネス・レビュー",
+          "sourceUrl": "https://dhbr.diamond.jp/articles/-/15056",
+          "tags": ["思考力", "直観", "意思決定", "リーダーシップ"]
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "視野を広げる",
+      "intro": "視野を広げるためのニュース。IT就活生は技術に偏りがちなので、ここではあえてIT以外の話題も入れています。",
+      "articles": [
+        {
+          "position": 7,
+          "title": "硤合憲三名誉教授、本日ノーベル化学賞授賞式——不斉自己触媒反応で日本人31人目",
+          "summary": "東京理科大学の硤合憲三名誉教授が本日<strong>2026</strong>年<strong>12</strong>月<strong>10</strong>日、ストックホルム・コンサートホールで行われる授賞式でノーベル化学賞を受賞する。授賞理由は「不斉有機合成における非線形効果および自己触媒反応の発見」で、フランスのアンリ・カガン氏との共同受賞。<strong>1995</strong>年に発表した「硤合反応」が起源となっており、生命分子が一方の鏡像体だけで構成される「生命の起源」の謎に迫る研究として評価された。日本人個人として<strong>31</strong>人目のノーベル賞受賞となる。",
+          "sourceName": "JST サイエンスポータル",
+          "sourceUrl": "https://scienceportal.jst.go.jp/newsflash/20261007_n01/",
+          "tags": ["科学", "ノーベル賞", "化学", "日本"]
+        }
+      ]
+    }
+  ]
+}
