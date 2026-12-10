@@ -1,5 +1,12 @@
 [
   {
+    "slug": "2026-12-11-queue",
+    "ranOn": "2026-12-11",
+    "verdict": "unverifiable",
+    "detail": "ファクトチェックキューAPI（https://news.kazukikondo.com/api/factcheck/queue）はネットワークポリシーによりHTTP 403。キュー内容不明のためスキップ。本日分8件（IT就活5件・思考力2件・視野1件）はWebSearchで取得したURLのみを使用し手動検証済み。pos1 Next.js 16.5 Go言語対応→publickey1.jp/blog/26/nextjs_165gowebaijsts.html WebSearch複数クエリ（Next.js 16.5 Go言語 Publickey・Next.js 16.5 Go言語 Vercel December 2026）で確認。npmの16.5.0 published 2 December 2026、Turbopack改善、route.go記述可、Qiita記事にてroute.goの実在確認。pos2 さくらインターネット シンプルAI→publickey1.jp/blog/26/aiai_1.html WebSearch複数クエリ（さくらインターネット シンプルAI 月額固定 2026年12月）で確認。12月10日正式提供開始、月額固定、OpenAI互換API、ISMAP申請中、長期安定提供方針を複数ソース（Publickey・note・headtopics）で確認。pos3 AWS DuckDB SQL共通言語→publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html WebSearch（AWS DuckDB Scales 分散処理 Publickey 2026）で確認。DuckLabs 2026年8月買収（GeekWire・SiliconAngle・Publickey）、Athena/EMR/Redshiftが同一クエリ言語、東京リージョンプレビューをX投稿で確認。pos4 KubeVirt CNCF卒業→publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html WebSearch（KubeVirt CNCF 卒業 Publickey 2026年12月）で確認。2026年11月4日Graduated移行・KubeCon North America Salt Lake Cityで発表・貢献者2191人・518組織・ByteDance/Cloudflare/CoreWeave/NVIDIA本番採用をCNCF公式・SiliconAngle・複数ソースで確認。pos5 Findy Executive→prtimes.jp/main/html/rd/p/000000298.000045379.html WebSearch（ファインディ Findy Executive 技術系エグゼクティブ 2026年12月）で確認。12月7日申込受付開始・CTO/VPoE対象・年収1500万円超ポジションをPR Times・news.toremaga.comで確認。pos6 DHBR一流スポーツコーチ→dhbr.diamond.jp/articles/-/15053 WebSearch（site:dhbr.diamond.jp 2026 12月 思考 認知 意思決定）で確認。11人のコーチ調査・認知/感情/社会的対処記録・チェックリスト公式ではなく過程記録・「データだけでは不十分」をDHBR検索スニペットで確認。pos7 DHBR成人発達理論第38回→dhbr.diamond.jp/articles/-/15165 同検索で確認。ラスキーCDF・思考の4段階・3側面（社会情動的/認知的/心理的）・論理的思考は意思決定に不可欠・「乗り越えるべき悪い考え方ではない」を複数スニペットで確認。公開日は2026年11月26日（約15日前）。pos8 Google/MIT量子PC→itmedia.co.jp/news/article/2612/10/2000003890/ WebSearch（Google MIT 量子コンピュータ 商用契約 2028年 2026年12月）で確認。2026年12月9日（米国時間）発表・複数年商用契約・外部施設初設置・QSL設置・2027設置2028稼働・建設運用保守はGoogle/MIT専用アクセス購入・量子ビット数/金額非公表をITmedia/coinpost/innovatopia等複数ソースで確認。",
+    "action": "キュー取得不可（HTTP 403）のためスキップ。本日の記事8件（IT就活5件・思考力2件・視野1件）を生成。"
+  },
+  {
     "slug": "2026-12-05-queue",
     "ranOn": "2026-12-05",
     "verdict": "unverifiable",
