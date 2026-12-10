@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-11",
+  "label": "2026年12月11日 (金)",
+  "intro": "VercelがNext.js <strong>16.5</strong>でGo言語のWebアプリ開発に対応し、さくらインターネットが月額固定AI「シンプルAI」を<strong>12</strong>月<strong>10</strong>日に正式提供開始、AWSがDuckDB SQLをAthena/EMR/Redshiftの共通分析言語に採用、KubeVirtが貢献者<strong>2,191</strong>人でCNCF卒業プロジェクトに昇格、GoogleとMITが量子コンピュータの初の商用オンプレミス契約（<strong>2028</strong>年稼働予定）を締結した。",
+  "sections": [
+    {
+      "key": "it",
+      "title": "IT就活ニュース",
+      "intro": null,
+      "articles": [
+        {
+          "position": 1,
+          "title": "Next.js 16.5、Go言語によるWebアプリ開発を公式サポート——Turbopackのビルド速度・メモリも改善",
+          "summary": "Vercelは<strong>2026</strong>年<strong>12</strong>月<strong>2</strong>日、Next.js <strong>16</strong>.<strong>5</strong>をリリースし、Go言語によるWebアプリケーション開発を公式サポートした。route.goなどGoで記述したルートハンドラーをNext.jsアプリに組み込めるようになり、JS/TSの開発生産性とコンパイル言語の実行効率を併用する構成が可能となった。Rust製バンドラーTurbopackのコンパイル速度向上とメモリ使用量削減も含まれており、同社は「AI時代にはJavaScript/TypeScriptの生産性だけでなくコンパイル言語の効率性も重要」とする方向性を示している。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+          "tags": ["技術トレンド", "Next.js", "Go", "Vercel"]
+        },
+        {
+          "position": 2,
+          "title": "さくらインターネット、月額固定料金AIサービス「シンプルAI」を正式提供——OpenAI互換APIでシステム組み込みを想定",
+          "summary": "さくらインターネットは<strong>2026</strong>年<strong>12</strong>月<strong>10</strong>日、月額固定料金でAIを提供するクラウドサービス「シンプルAI」の正式提供を開始した。従量課金制の「さくらのAI Engine」と異なり、自社システムへのAI組み込みを主な用途として想定した設計で、OpenAI APIと同形式のAPIを採用する。同社はISMAP（政府情報システムのためのセキュリティ評価制度）への登録申請を行い、モデル変更による応答の変化を抑える長期安定提供の方針も打ち出している。料金の詳細はサービス開始時に公開するとしている。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/aiai_1.html",
+          "tags": ["技術トレンド", "AI", "クラウド", "さくらインターネット"]
+        },
+        {
+          "position": 3,
+          "title": "AWSが「DuckDB SQL」をデータ分析の共通言語に採用——Amazon Athena・EMR・Redshiftが同一クエリで統一",
+          "summary": "AWSはre:Invent <strong>2026</strong>でオープンソースDB「DuckDB」のSQLをAWSデータ分析サービス群の共通言語として採用することを発表した。Amazon Athena、Amazon EMR、Amazon Redshiftが同じDuckDB SQLで統一され、サービスをまたいだクエリの共通化が可能になる。背景として同社は<strong>2026</strong>年<strong>8</strong>月にDuckDBを開発したDuckLabsを買収しており、DuckDB本体はDuckDB Foundationが管理し買収には含まれていない。Amazon AthenaのDuckDBエンジンは東京リージョンでもプレビューが開始されている。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html",
+          "tags": ["技術トレンド", "AWS", "DuckDB", "データ分析"]
+        },
+        {
+          "position": 4,
+          "title": "KubeVirt、CNCFの最上位「卒業プロジェクト」に昇格——貢献者2,191人、ByteDanceやNVIDIAが本番採用",
+          "summary": "Cloud Native Computing Foundation（CNCF）はKubernetes上で仮想マシンを管理できる「KubeVirt」を<strong>2026</strong>年<strong>11</strong>月<strong>4</strong>日に最高成熟度レベルの「卒業プロジェクト」に移行し、KubeCon North America（ソルトレイクシティ）で発表した。貢献者は<strong>2,191</strong>人、参画組織は<strong>518</strong>に上る。ByteDance・Cloudflare・CoreWeave・NVIDIAが本番環境で採用済みで、VMware代替としての需要も背景にある。今後もGPU対応の改善や機密コンピューティング機能の強化を継続するとしている。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html",
+          "tags": ["技術トレンド", "Kubernetes", "OSS", "CNCF"]
+        },
+        {
+          "position": 5,
+          "title": "Findy、技術系エグゼクティブ向け転職支援「Findy Executive」の申込受付を開始——CTO・VPoE向け年収1,500万円超ポジション",
+          "summary": "ファインディは<strong>2026</strong>年<strong>12</strong>月<strong>7</strong>日、CTO・VPoEなど技術系エグゼクティブ向けの転職支援サービス「Findy Executive」の専用ページを公開し、申込受付を開始した。年収<strong>1,500</strong>万円以上のポジションを多数保有するとしており、エンジニアリング組織トップ層の転職を専門に扱う。エンジニア転職支援「Findy Engineer」を展開してきた同社が、エグゼクティブ専門という新カテゴリへ参入した形となる。",
+          "sourceName": "PR TIMES",
+          "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000298.000045379.html",
+          "tags": ["採用", "転職", "エグゼクティブ", "Findy"]
+        }
+      ]
+    },
+    {
+      "key": "thinking",
+      "title": "思考力を育てる",
+      "intro": "AI時代こそ、自分の思考力を鍛えるニュース。技術ニュースだけ追っていても本質的な力はつきません。",
+      "articles": [
+        {
+          "position": 6,
+          "title": "DHBR12月号——一流スポーツコーチ11人が示す「重圧下の意思決定」、データだけでは不十分",
+          "summary": "DHBRは世界のプロスポーツで成功した<strong>11</strong>人のコーチを対象に、重大な局面の前後でどう思考し行動したかを追跡調査した研究を紹介する。意思決定に際して認知的・感情的・社会的にどう対処しているかを明らかにすることを目的とし、特性のチェックリストや意思決定の公式ではなく「意思決定の過程そのもの」を記録した点が特徴である。研究のテーゼは「データだけでは不十分」で、定量データを超えた人間の認知プロセスが判断の質を左右することを示す内容となっている。",
+          "sourceName": "DIAMONDハーバード・ビジネス・レビュー",
+          "sourceUrl": "https://dhbr.diamond.jp/articles/-/15053",
+          "tags": ["思考力", "意思決定", "認知", "リーダーシップ"]
+        },
+        {
+          "position": 7,
+          "title": "DHBR連載「成人発達理論」第38回——ラスキーの認知的発達フレームワークが示す思考の4段階",
+          "summary": "DHBRの連載第<strong>38</strong>回では、オットー・ラスキーが提唱する「構成主義的発達フレームワーク（CDF）」をもとに、大人の思考が進化する<strong>4</strong>つの段階を解説する。CDFは人間の発達を「社会情動的」「認知的」「心理的」の<strong>3</strong>側面に分けて捉え、認知面は物事の構造や関係性をどう把握するかに関わる。論理的思考の段階は意思決定に不可欠な能力であり「乗り越えるべき悪い考え方ではない」と論じており、要素を切り離したままでは全体のつながりを見失うというリスクも指摘する。",
+          "sourceName": "DIAMONDハーバード・ビジネス・レビュー",
+          "sourceUrl": "https://dhbr.diamond.jp/articles/-/15165",
+          "tags": ["思考力", "成人発達理論", "認知", "意思決定"]
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "視野を広げる",
+      "intro": "視野を広げるためのニュース。IT就活生は技術に偏りがちなので、ここではあえてIT以外の話題も入れています。",
+      "articles": [
+        {
+          "position": 8,
+          "title": "GoogleとMITが量子コンピュータの初の商用オンプレミス契約——2028年に稼働、外部施設への設置は初",
+          "summary": "Google Quantum AIは<strong>2026</strong>年<strong>12</strong>月<strong>9</strong>日（米国時間）、マサチューセッツ工科大学（MIT）と量子コンピュータのオンプレミス提供に関する複数年の商用契約を締結したと発表した。Googleにとって初の外部施設への商用設置となり、設置場所はMITのQuantum Systems Lab（マサチューセッツ州ケンブリッジ）。<strong>2027</strong>年に設置・<strong>2028</strong>年に稼働する見込みで、建設・運用・保守はGoogleが担い、MITが専用アクセスを購入する契約形態となっている。量子ビット数や契約金額は非公表となっている。",
+          "sourceName": "ITmedia NEWS",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/10/2000003890/",
+          "tags": ["科学", "量子コンピュータ", "Google", "MIT"]
+        }
+      ]
+    }
+  ]
+}
