@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-12",
+  "label": "2026年12月12日 (土)",
+  "intro": "転職ドラフトが<strong>4万</strong>件のレジュメデータを活用した市場評価サービス「コンパス」を提供開始、LAPRASがITエンジニア<strong>14</strong>職種年収推移データを公開しPM求人が<strong>3.4</strong>倍に急伸、AWSがオープンウェイトモデル「Amazon Ergo」（<strong>1.1</strong>兆パラメーター）を公開、MCPが年<strong>2</strong>回（<strong>3</strong>月・<strong>9</strong>月）の定期リリースサイクルを発表、神奈川大学が成層圏<strong>30</strong>km目標のハイブリッドロケットを長崎で打ち上げ実験予定。",
+  "sections": [
+    {
+      "key": "it",
+      "title": "IT就活ニュース",
+      "intro": null,
+      "articles": [
+        {
+          "position": 1,
+          "title": "転職ドラフト、指名データ活用の「コンパス」提供開始——自分の市場評価をスカウト前に確認",
+          "summary": "リブセンスは転職ドラフトの新機能「コンパス」の提供を開始した。<strong>4万</strong>件以上のレジュメと<strong>12万</strong>件以上の指名データを活用し、スカウト前に企業側から見た自分の評価傾向を事前確認できる仕組みだ。これまで「キャリアを評価される怖さ」を感じていた転職者の心理的ハードルを下げることを目的としており、転職活動の準備段階での活用が想定されている。",
+          "sourceName": "PR TIMES",
+          "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000241.000015443.html",
+          "tags": ["採用", "転職", "転職ドラフト"]
+        },
+        {
+          "position": 2,
+          "title": "LAPRAS、ITエンジニア14職種年収推移データを公開——PM求人3.4倍、AI・データ領域は44倍に急伸",
+          "summary": "LAPRASは<strong>14</strong>職種のITエンジニア年収推移データを公開した。<strong>2025</strong>年<strong>1</strong>月〜<strong>2026</strong>年<strong>10</strong>月の集計では、PM求人が約<strong>3.4</strong>倍に急伸し、AI・データ領域のFDE求人は約<strong>44</strong>倍に拡大した。エンジニア市場全体の需要動向を把握できるデータで、職種別に需要の変化が大きく異なることが示されている。",
+          "sourceName": "PR TIMES",
+          "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000168.000024729.html",
+          "tags": ["採用", "年収", "エンジニア転職"]
+        },
+        {
+          "position": 3,
+          "title": "AWS、1.1兆パラメーターのオープンウェイトモデル「Amazon Ergo」を公開——MoE設計、100万トークンコンテキスト対応",
+          "summary": "AWSはre:Invent <strong>2026</strong>で、オープンウェイトのAIモデル「Amazon Ergo」を公開した。パラメーター数<strong>1.1</strong>兆のMoE（Mixture of Experts）設計で、コンテキスト長<strong>100</strong>万トークンに対応する。推論コストは入力<strong>$1</strong>・出力<strong>$3</strong>/百万トークンと公表されており、生成速度は<strong>400</strong>トークン/秒。モデルウェイトは公開されており、自社インフラへのデプロイも可能だ。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
+          "tags": ["技術トレンド", "AI", "LLM", "AWS"]
+        },
+        {
+          "position": 4,
+          "title": "MCPが年2回（3月・9月）の定期リリースサイクルを発表——次回は2027年3月末",
+          "summary": "MCP（Model Context Protocol）仕様のガバナンスを担うAgentic AI Foundation（AAIF）は、今後の仕様リリースを毎年<strong>3</strong>月末・<strong>9</strong>月末の年<strong>2</strong>回（半年ごと）に定める定期サイクルへ移行すると発表した。次回リリースは<strong>2027</strong>年<strong>3</strong>月<strong>30</strong>日を目標としており、バージョン番号も「<strong>2027</strong>-<strong>03</strong>-<strong>30</strong>」形式となる見込みだ。準備が間に合わない提案は仕様全体を遅らせずに後のリリースへ持ち越すルールとなっている。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/mcp39.html",
+          "tags": ["技術トレンド", "MCP", "AI", "標準化"]
+        },
+        {
+          "position": 5,
+          "title": "ガートナー、2026年ソフトウェアエンジニアリング重要トレンド発表——「AIとSDLC」の6トレンドを予測",
+          "summary": "ガートナーは<strong>2026</strong>年<strong>11</strong>月<strong>18</strong>日、ソフトウェアエンジニアリングにおける重要戦略テクノロジートレンドを発表した。「AIをSDLCに取り入れる（Fit AI into SDLC）」と「SDLCをAIのために準備する（Fit SDLC for AI）」の<strong>2</strong>テーマを軸に<strong>6</strong>つのトレンドを示している。AIの急速な進展によりソフトウェア開発ライフサイクル（SDLC）全体が再構築されるとの見方を示した内容となっている。",
+          "sourceName": "Publickey",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
+          "tags": ["技術トレンド", "AI", "SDLC", "Gartner"]
+        }
+      ]
+    },
+    {
+      "key": "thinking",
+      "title": "思考力を育てる",
+      "intro": "AI時代こそ、自分の思考力を鍛えるニュース。技術ニュースだけ追っていても本質的な力はつきません。",
+      "articles": [
+        {
+          "position": 6,
+          "title": "AIに頼ると考える力は衰える?——「他脳思考」著者・中平健太「下がるどころか上がる」",
+          "summary": "書籍『AIで終わる人 AIで化ける人』著者の中平健太は、AIに頼ると思考力は「下がるどころか上がる」と主張する。鍵は、AIを作業の代行役ではなく考えを深める相手として使う「他脳思考」という概念だ。自分の知識だけに頼らず、AIや他者の知恵を借りて思考を展開することで認知的リソースが広がるという立場を取る。全<strong>4</strong>回の連載インタビューの第<strong>1</strong>回。",
+          "sourceName": "Mynavi Tech+",
+          "sourceUrl": "https://news.mynavi.jp/techplus/article/20261210-5523237/",
+          "tags": ["思考力", "AI", "書籍", "認知"]
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "視野を広げる",
+      "intro": "視野を広げるためのニュース。IT就活生は技術に偏りがちなので、ここではあえてIT以外の話題も入れています。",
+      "articles": [
+        {
+          "position": 7,
+          "title": "リーグワン2026-27シーズン、12月12日開幕——全27チーム参加、昨季王者神戸がトヨタと初戦",
+          "summary": "NTTジャパンラグビー リーグワン<strong>2026</strong>-<strong>27</strong>シーズンが<strong>2026</strong>年<strong>12</strong>月<strong>12</strong>日に開幕する。D<strong>1</strong>（<strong>12</strong>チーム）・D<strong>2</strong>（<strong>8</strong>チーム）・D<strong>3</strong>（<strong>7</strong>チーム）の合計<strong>27</strong>チームが参加し、昨季王者コベルコ神戸スティーラーズはノエビアスタジアム神戸でトヨタヴェルブリッツと初戦を迎える。今季は国立競技場でのリーグ戦初開催も予定されており、決勝は<strong>2027</strong>年<strong>6</strong>月<strong>6</strong>日の予定だ。",
+          "sourceName": "スポーツナビ",
+          "sourceUrl": "https://sports.yahoo.co.jp/official/detail/2026082100064-spnaviow",
+          "tags": ["スポーツ", "ラグビー"]
+        },
+        {
+          "position": 8,
+          "title": "神奈川大学、3Dプリンタ製燃料ロケット打ち上げ実験——本日から長崎で成層圏30km目標",
+          "summary": "神奈川大学工学部は<strong>2026</strong>年<strong>12</strong>月<strong>4</strong>日、3Dプリンタ製燃料など独自技術を搭載したハイブリッドロケットを長崎市で<strong>12</strong>月<strong>12</strong>〜<strong>15</strong>日（天候次第）に打ち上げると発表した。目標高度は成層圏の<strong>30</strong>kmで、<strong>2021</strong>年の<strong>10.1</strong>km到達・<strong>2024</strong>年のマッハ<strong>1.5</strong>記録に次ぐ挑戦となる。将来的には<strong>2027</strong>年に宇宙空間の高度<strong>100</strong>kmへの到達を目指している。",
+          "sourceName": "AFPBB News",
+          "sourceUrl": "https://www.afpbb.com/articles/-/3665671",
+          "tags": ["科学", "ロケット", "宇宙"]
+        }
+      ]
+    }
+  ]
+}
